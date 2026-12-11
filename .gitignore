@@ -1,0 +1,18 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# macOS metadata
+.DS_Store
+
+# Archives & temporary exports
+*.zip
+
+# Runtime-generated session artifacts (keep pre-trained model artifact)
+data/vehicles/
+data/vehicles_registry.json
+data/session_history.csv

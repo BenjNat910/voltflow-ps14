@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GridPulse PS14 — EV Charging Station & Microgrid Command Center</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Persistent Left Control Sidebar -->
+    <aside class="sidebar">
+      <div class="brand-card">
+        <div class="brand-row">
+          <div class="brand-logo">⚡</div>
+          <div>
+            <h1>GridPulse PS14</h1>
+            <p class="muted">EV Microgrid & Dispatch OS</p>
+          </div>
+        </div>
+        <div class="clock-bar">
+          <div>
+            <span class="label-xs">STATION CLOCK</span>
+            <div id="simClock" class="clock-readout">--:--</div>
+          </div>
+          <div class="clock-actions">
+            <button id="btnAutoPlay" class="btn btn-sm btn-primary" title="Toggle Auto Simulation">▶ Play</button>
+            <button id="btnStep5" class="btn btn-sm">+5m</button>
+            <button id="btnStep15" class="btn btn-sm">+15m</button>
+          </div>
+        </div>
+        <div class="preset-row">
+          <button class="btn btn-xs" data-preset="rush_15_vehicles">15-EV Rush</button>
+          <button class="btn btn-xs" data-preset="solar_midday">12:30 Solar</button>
+          <button class="btn btn-xs" data-preset="clean_reset">Clean Idle</button>
+        </div>
+      </div>
+
+      <!-- Chaos Simulator Panel (Req #34) -->
+      <section class="panel chaos-panel">
+        <div class="panel-head">
+          <h2>Live Chaos Simulator</h2>
+          <span class="badge badge-danger">REQ #34</span>
+        </div>
+        <p class="muted xs">Inject live grid & bay disruptions for judge demos.</p>
+        <div class="chaos-stack">
+          <button id="btnChaosFault" class="chaos-btn">
+            <span class="chaos-ico">🔧</span>
+            <span>
+              <strong>Trigger Bay 1 Fault</strong>
+              <small id="statusChaosFault">Bay 1 Online (50 kW DC)</small>
+            </span>
+          </button>
+          <button id="btnChaosBrownout" class="chaos-btn">
+            <span class="chaos-ico">📉</span>
+            <span>
+              <strong>Grid Brownout (65 kW)</strong>
+              <small id="statusChaosBrownout">Nominal 100 kW Grid Cap</small>
+            </span>
+          </button>
+          <button id="btnChaosEmergency" class="chaos-btn chaos-urgent">
+            <span class="chaos-ico">🚑</span>
+            <span>
+              <strong>Walk-In Emergency EV</strong>
+              <small>Inject 12% SoC · 35m Deadline</small>
+            </span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Officer Policy Controls (Req #10, #17, #21) -->
+      <section class="panel officer-panel">
+        <div class="panel-head">
+          <h2>Officer Policy Controls</h2>
+          <span class="badge badge-cyan">LIVE</span>
+        </div>
+        <div class="form-stack">
+          <label class="field">
+            <span>Scheduling Algorithm</span>
+            <select id="selAlgorithm">
+              <option value="Weighted_Score">Weighted Score A(v,c)</option>
+              <option value="EDF_FC">EDF-FC (Deadline + Preempt)</option>
+              <option value="Dynamic_SJF">Dynamic SJF + Aging</option>
+              <option value="Priority">Priority (Ambulance/Police)</option>
+              <option value="FCFS">FCFS (Arrival Order)</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Power Distribution</span>
+            <select id="selDistribution">
+              <option value="Proportional_Flexible_Throttle">Throttle Flexible First (Req #16)</option>
+              <option value="Urgent_First_Strict">Urgent Lock (Strict)</option>
+              <option value="Equal_Share">Equal Share Across Bays</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Traffic Mode</span>
+            <select id="selTrafficMode">
+              <option value="SUDDEN ARRIVAL BURST">SUDDEN ARRIVAL BURST</option>
+              <option value="Normal Traffic">Normal Traffic</option>
+              <option value="High-Power Vehicle Arrivals">High-Power Vehicle Arrivals</option>
+              <option value="Low Station Power">Low Station Power</option>
+              <option value="Multiple Urgent Departures">Multiple Urgent Departures</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>BESS Microgrid Mode</span>
+            <select id="selBessMode">
+              <option value="auto_ml">ML Automated Controller</option>
+              <option value="force_discharge">Force Discharge Boost (+25 kW)</option>
+              <option value="standby">Standby (Grid Only)</option>
+            </select>
+          </label>
+          <div class="field-row">
+            <label class="field">
+              <span>Wait Threshold (m)</span>
+              <input id="inpThresholdWait" type="number" min="10" max="180" value="45" />
+            </label>
+            <label class="field">
+              <span>Sim Hour (0-23)</span>
+              <input id="inpSimHour" type="number" min="0" max="23" value="18" />
+            </label>
+          </div>
+          <label class="toggle-row">
+            <input id="chkAuto80Cap" type="checkbox" />
+            <span>Auto-cap 80% during surge</span>
+          </label>
+          <button id="btnApplyOfficer" class="btn btn-primary full-w">Apply Officer Settings</button>
+        </div>
+      </section>
+    </aside>
+
+    <!-- Main Dashboard Viewport -->
+    <main class="main-area">
+      <!-- Top Telemetry KPI Ribbon -->
+      <header class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">UTILITY DRAW / EFFECTIVE CAP</span>
+          <div class="kpi-val"><span id="kpiDraw">0</span> <small>/ <span id="kpiEffCap">100</span> kW</small></div>
+          <div id="kpiCapNote" class="kpi-sub">Nominal 100 kW Grid</div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">ROOFTOP SOLAR + 50 kWh BESS</span>
+          <div class="kpi-val"><span id="kpiSolar">0</span> <small>kW</small> · <span id="kpiBessPct">68</span><small>%</small></div>
+          <div id="kpiBessNote" class="kpi-sub">BESS Idle</div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">STATION LOAD / REQUESTED</span>
+          <div class="kpi-val"><span id="kpiAlloc">0</span> <small>/ <span id="kpiReq">0</span> kW</small></div>
+          <div id="kpiThrottleNote" class="kpi-sub">Zero Throttling</div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">MoP EV TARIFF</span>
+          <div class="kpi-val">₹<span id="kpiTariff">12.00</span><small>/kWh</small></div>
+          <div id="kpiTariffNote" class="kpi-sub">Standard Rate</div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">CARBON INTENSITY & SAVED</span>
+          <div class="kpi-val"><span id="kpiCarbon">640</span> <small>gCO₂/kWh</small></div>
+          <div id="kpiCarbonSaved" class="kpi-sub emerald">0.00 kg CO₂ saved</div>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">AMBIENT & QUEUE DEPTH</span>
+          <div class="kpi-val"><span id="kpiTemp">34</span><small>°C</small> · <span id="kpiQueueTot">0</span> <small>queued</small></div>
+          <div id="kpiTempNote" class="kpi-sub">Normal Thermal Band</div>
+        </div>
+      </header>
+
+      <!-- Navigation Tabs -->
+      <nav class="tab-bar">
+        <button class="tab-btn active" data-tab="operations">Live Operations & Queue ETA</button>
+        <button class="tab-btn" data-tab="register">Register EV & Vehicle JSON</button>
+        <button class="tab-btn" data-tab="weights">Officer Weights A(v,c)</button>
+        <button class="tab-btn" data-tab="ml">ML Continuous Learning & Solar</button>
+        <button class="tab-btn" data-tab="receipts">Driver Receipts & Benchmarks</button>
+      </nav>
+
+      <!-- TAB 1: Live Operations -->
+      <section id="tab-operations" class="tab-panel active">
+        <div class="section-header">
+          <div>
+            <h2>Charging Bays (2 × 50 kW DC Fast · 2 × 22 kW AC)</h2>
+            <p class="muted xs">CC-CV tapering (&gt;80% SoC cuts rate 50%), ≥40°C DC thermal derate (-12%), Urgent lock &amp; Flexible throttling.</p>
+          </div>
+          <div id="mlAdvisorPill" class="advisor-pill">ML BESS Advisor: Analyzing...</div>
+        </div>
+
+        <div id="baysGrid" class="bays-grid"></div>
+
+        <!-- Separate Queue & ETA Monitor Window (Req #6, #7, #8, #9) -->
+        <div class="dual-queue-grid">
+          <div class="panel queue-panel">
+            <div class="panel-head">
+              <div>
+                <h3>50 kW DC Fast Queue</h3>
+                <span class="muted xs">Cars &amp; Emergency · Next-Charger ETA &amp; Slack(v)</span>
+              </div>
+              <span id="q50CountBadge" class="badge badge-cyan">0 waiting</span>
+            </div>
+            <div id="queue50Body" class="queue-list"></div>
+          </div>
+
+          <div class="panel queue-panel">
+            <div class="panel-head">
+              <div>
+                <h3>22 kW AC Standard Queue</h3>
+                <span class="muted xs">Bikes, Autos &amp; ≤11 kW EVs · Overflow Rule #8 &amp; Aging #9</span>
+              </div>
+              <span id="q22CountBadge" class="badge badge-emerald">0 waiting</span>
+            </div>
+            <div id="queue22Body" class="queue-list"></div>
+          </div>
+        </div>
+
+        <!-- Live Microgrid Telemetry Chart + Dispatch Event Feed -->
+        <div class="ops-bottom-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Live Power, Solar &amp; BESS Dispatch Stream</h3>
+              <span class="muted xs">kW allocation vs grid cap</span>
+            </div>
+            <canvas id="livePowerChart" width="640" height="220"></canvas>
+          </div>
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Station Dispatch &amp; Rule Audit Log</h3>
+              <span class="muted xs">Real-time rule triggers</span>
+            </div>
+            <div id="eventLogList" class="event-log"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: Register EV & Vehicle JSON -->
+      <section id="tab-register" class="tab-panel">
+        <div class="reg-layout">
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Register Arriving EV</h2>
+              <span class="badge badge-cyan">OOP + JSON PERSISTENCE</span>
+            </div>
+            <form id="registerForm" class="reg-form">
+              <div class="form-row">
+                <label class="field">
+                  <span>Quick Catalog Preset</span>
+                  <select id="regCatalog">
+                    <option value="">-- Custom / Select EV --</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Vehicle Category</span>
+                  <select id="regCategory" required>
+                    <option value="car">ElectricCar (car)</option>
+                    <option value="bike">ElectricBike (bike)</option>
+                    <option value="auto">ElectricAuto (auto)</option>
+                    <option value="emergency">EmergencyVehicle (emergency)</option>
+                  </select>
+                </label>
+              </div>
+              <div class="form-row">
+                <label class="field">
+                  <span>Company (e.g. Tata)</span>
+                  <input id="regCompany" type="text" value="Tata" required />
+                </label>
+                <label class="field">
+                  <span>Make (e.g. Nexon EV)</span>
+                  <input id="regMake" type="text" value="Nexon EV" required />
+                </label>
+                <label class="field">
+                  <span>Registration Number</span>
+                  <input id="regNumber" type="text" value="AP21RG8842" required />
+                </label>
+              </div>
+              <div class="form-row">
+                <label class="field">
+                  <span>Battery Capacity (kWh)</span>
+                  <input id="regBattery" type="number" step="0.1" value="40.5" required />
+                </label>
+                <label class="field">
+                  <span>Onboard Max Acceptance (kW)</span>
+                  <input id="regOnboard" type="number" step="0.1" value="50" required />
+                </label>
+                <label class="field">
+                  <span>Connector Type</span>
+                  <select id="regConnector">
+                    <option value="CCS2">CCS2</option>
+                    <option value="Type2">Type2</option>
+                    <option value="Bharat-AC001">Bharat-AC001</option>
+                    <option value="UNKNOWN">UNKNOWN (Test Invalid)</option>
+                  </select>
+                </label>
+              </div>
+              <div class="form-row">
+                <label class="field">
+                  <span>Current SoC (%)</span>
+                  <input id="regCurrentSoc" type="number" step="1" value="25" required />
+                </label>
+                <label class="field">
+                  <span>Target SoC (%)</span>
+                  <input id="regTargetSoc" type="number" step="1" value="100" required />
+                </label>
+                <label class="field">
+                  <span>Departure Deadline (min)</span>
+                  <input id="regDepartureMin" type="number" step="5" value="120" required />
+                </label>
+              </div>
+              <div class="form-row">
+                <label class="field">
+                  <span>Priority Tier</span>
+                  <select id="regPriority">
+                    <option value="standard">Standard</option>
+                    <option value="urgent_walkin">Urgent Walk-in</option>
+                    <option value="police">Police EV</option>
+                    <option value="ambulance">Ambulance EV</option>
+                  </select>
+                </label>
+                <div class="field checkbox-wrap">
+                  <label class="toggle-row">
+                    <input id="regEcoSaver" type="checkbox" />
+                    <span>Request Eco-Saver Mode (Min Rate + 80% Cap, disabled at surge)</span>
+                  </label>
+                </div>
+              </div>
+              <div class="btn-row">
+                <button type="submit" class="btn btn-primary">Register &amp; Dispatch EV</button>
+                <button type="button" id="btnGenPlate" class="btn">Generate Plate</button>
+                <button type="button" id="btnFill11kw" class="btn">Test 11 kW Guard</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Saved Vehicle Class JSON (Req #11)</h3>
+              <span class="muted xs">Inspect persisted OOP object</span>
+            </div>
+            <div class="field-row" style="margin-bottom:10px;">
+              <input id="inpLookupReg" type="text" placeholder="Enter Reg (e.g. AP21RG1999)" />
+              <button id="btnLookupJson" class="btn btn-sm btn-primary">Inspect JSON</button>
+            </div>
+            <pre id="vehicleJsonViewer" class="json-box">Register or select a vehicle to inspect its persisted OOP JSON class object...</pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: Officer Weights A(v,c) -->
+      <section id="tab-weights" class="tab-panel">
+        <div class="weights-layout">
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Weighted Scoring Engine: A(v,c) = Σ wᵢ·Xᵢ</h2>
+              <span class="badge badge-cyan">REQ #23 &amp; #24</span>
+            </div>
+            <p class="muted xs">Tune operator weights live to control queue prioritization across compatibility, slack, priority, efficiency, speed, aging fairness, and carbon alignment.</p>
+            <div id="weightSliders" class="sliders-stack"></div>
+            <div class="btn-row" style="margin-top:12px;">
+              <button id="btnApplyWeights" class="btn btn-primary">Update Weights &amp; Re-Rank</button>
+              <button id="btnResetWeights" class="btn">Reset Balanced</button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Live Queued Vehicles — A(v,c) Breakdown</h3>
+              <span class="muted xs">Real-time criteria values [0..1]</span>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Vehicle</th>
+                    <th>Lane</th>
+                    <th>C</th>
+                    <th>S</th>
+                    <th>U</th>
+                    <th>E</th>
+                    <th>T</th>
+                    <th>F (Age)</th>
+                    <th>R</th>
+                    <th>A(v,c)</th>
+                  </tr>
+                </thead>
+                <tbody id="weightsTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: ML Continuous Learning & Solar -->
+      <section id="tab-ml" class="tab-panel">
+        <div class="ml-header-bar">
+          <div>
+            <h2>Continuous Learning ML &amp; Microgrid Intelligence</h2>
+            <p class="muted xs">Warm-Start Histogram Random Forests trained across all 4 datasets: Balanced, Peak Burst, Grid Faults &amp; Synthetic Telemetry.</p>
+          </div>
+          <div class="btn-row">
+            <button id="btnRetrainLive" class="btn btn-primary">Retrain on Live Buffer</button>
+            <button id="btnRetrainFull" class="btn">Full Multi-Dataset Retrain</button>
+          </div>
+        </div>
+
+        <div id="mlSummaryGrid" class="ml-cards-grid"></div>
+
+        <div class="ml-charts-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Continuous Batch Learning Progression (batch_01 → live)</h3>
+              <span class="muted xs">Accuracy &amp; F1 across 21+ batches</span>
+            </div>
+            <canvas id="mlBatchChart" width="600" height="240"></canvas>
+          </div>
+          <div class="panel">
+            <div class="panel-head">
+              <h3>24-Hour Solar, Demand &amp; Carbon Profile</h3>
+              <span class="muted xs">30 kW PV peak (11–15h) &amp; gCO₂/kWh</span>
+            </div>
+            <canvas id="solar24Chart" width="600" height="240"></canvas>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:16px;">
+          <div class="panel-head">
+            <h3>Shortage &amp; BESS Predictor — Feature Importances</h3>
+            <span class="muted xs">Learned split gains across all microgrid intervals</span>
+          </div>
+          <div id="featureImportanceBars" class="fi-bars"></div>
+        </div>
+      </section>
+
+      <!-- TAB 5: Receipts & Benchmarks -->
+      <section id="tab-receipts" class="tab-panel">
+        <div class="receipts-grid">
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Driver Charging Receipts</h2>
+              <span class="badge badge-emerald">CARBON SAVED BADGE</span>
+            </div>
+            <div id="receiptsList" class="receipts-list"></div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>Dataset Edge-Case Benchmarks</h2>
+                <span class="muted xs">Verifies all 15 PDF rules from edge_cases_benchmark.json</span>
+              </div>
+              <button id="btnRunBenchmarks" class="btn btn-sm btn-primary">Run Verifier</button>
+            </div>
+            <div id="benchmarksResult" class="benchmarks-wrap">Click "Run Verifier" to audit all 15 benchmark edge cases against the live physics &amp; scheduler engine.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Peak 80% SoC Battery Health Confirmation Modal (Req #19 & #30) -->
+  <div id="cap80Modal" class="modal hidden">
+    <div class="modal-card">
+      <h3>Battery Health &amp; Peak Queue Saver (Req #19 &amp; #30)</h3>
+      <p id="cap80Text"></p>
+      <div class="modal-metrics" id="cap80Compare"></div>
+      <div class="btn-row" style="justify-content:flex-end;margin-top:16px;">
+        <button id="btnConfirm100" class="btn">Keep 100% Target (Slower CV Taper)</button>
+        <button id="btnConfirm80" class="btn btn-primary">Stop at 80% (Recommended)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

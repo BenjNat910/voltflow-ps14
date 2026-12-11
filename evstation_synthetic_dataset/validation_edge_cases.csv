@@ -1,0 +1,16 @@
+test_id,field,value,expected
+V001,current_soc_pct,-1,reject_out_of_range
+V002,current_soc_pct,100,accept_boundary
+V003,target_soc_pct,0,reject_or_noop_policy
+V004,target_soc_pct,100,accept_with_taper_estimate
+V005,target_soc_pct,65,reject_target_below_current_if_current_70
+V006,battery_capacity_kwh,0,reject_nonpositive_capacity
+V007,onboard_max_kw,11,cap_vehicle_power_at_11_kw
+V008,connector,UNKNOWN,reject_incompatible_connector
+V009,vehicle_id,EVcar0001 duplicate,reject_duplicate_id
+V010,departure_time,before_arrival,flag_invalid_deadline
+V011,requested_energy_kwh,,derive_from_capacity_and_soc
+V012,tariff,-1,reject_invalid_tariff
+V013,grid_cap_kw,0,no_power_and_escalate
+V014,battery_temp_c,50,thermal_safety_derate_or_stop
+V015,arrival_time,,reject_or_timestamp_on_ingest

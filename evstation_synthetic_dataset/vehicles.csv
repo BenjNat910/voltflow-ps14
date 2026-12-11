@@ -1,0 +1,501 @@
+vehicle_id,vehicle_type,vehicle_name,registration_number,battery_capacity_kwh,onboard_max_kw,connector,registered
+EVcar0001,car,Tata Tiago EV,TN66LD0001,108.9,11.0,CCS2,True
+EVcar0002,car,BYD Atto 3,KL72RF0002,83.1,22.0,CCS2,True
+EVcar0003,car,Citroen eC3,AP67ZH0003,45.5,3.3,Type2,True
+EVrikshaw0004,rikshaw,Euler HiLoad EV,AP17JV0004,17.3,4.6,Bharat-AC001,True
+EVcar0005,car,Tata Nexon EV,DL28HX0005,54.0,22.0,Type2,True
+EVcar0006,car,Tata Punch EV,TS20YE0006,83.4,7.2,Type2,True
+EVcar0007,car,Tata Tiago EV,TN65LX0007,66.3,7.4,CCS2,True
+EVcar0008,car,Tata Punch EV,UP06NS0008,74.2,22.0,CCS2,True
+EVrikshaw0009,rikshaw,Bajaj RE E-Tec,GJ39MA0009,14.0,8.3,Bharat-AC001,True
+EVcar0010,car,Tata Nexon EV,GJ29MA0010,85.0,1.0,CCS2,True
+EVcar0011,car,Hyundai Kona Electric,UP17JJ0011,35.8,2.3,CCS2,True
+EVcar0012,car,Citroen eC3,KA46PT0012,48.5,7.2,Type2,True
+EVbike0013,bike,Ather 450X,UP82FH0013,3.6,3.5,Bharat-AC001,True
+EVcar0014,car,Tesla Model Y,UP38RE0014,66.4,7.4,Type2,True
+EVrikshaw0015,rikshaw,Euler HiLoad EV,KA23FC0015,6.6,4.5,Bharat-AC001,True
+EVcar0016,car,Tata Punch EV,AP56CU0016,48.4,2.3,CCS2,True
+EVcar0017,car,Tata Punch EV,RJ25BT0017,82.2,3.3,Type2,True
+EVcar0018,car,Hyundai Kona Electric,TS58PT0018,91.0,3.3,CCS2,True
+EVrikshaw0019,rikshaw,Piaggio Ape E-City,KL74AR0019,16.9,3.2,Type2,True
+EVbike0020,bike,Bajaj Chetak,MH69ZN0020,4.7,1.1,Type2,True
+EVrikshaw0021,rikshaw,Piaggio Ape E-City,AP53JT0021,13.2,5.0,Bharat-AC001,True
+EVcar0022,car,Mahindra XUV400,GJ11HX0022,73.4,22.0,CCS2,True
+EVrikshaw0023,rikshaw,Euler HiLoad EV,KA66WM0023,7.8,9.2,Type2,True
+EVcar0024,car,MG ZS EV,TS84DL0024,33.7,11.0,Type2,True
+EVcar0025,car,BYD Atto 3,DL65FZ0025,93.2,7.2,CCS2,True
+EVcar0026,car,Tata Nexon EV,MH44BM0026,86.9,7.2,CCS2,True
+EVcar0027,car,BYD Atto 3,DL90WL0027,53.6,7.2,CCS2,True
+EVcar0028,car,Tata Tiago EV,DL56TE0028,76.5,1.0,Type2,True
+EVcar0029,car,Citroen eC3,TN77SL0029,107.4,2.3,CCS2,True
+EVbike0030,bike,River Indie,MH43EG0030,5.6,7.2,Type2,True
+EVcar0031,car,BYD Atto 3,AP17JS0031,73.7,2.3,CCS2,True
+EVcar0032,car,Tata Punch EV,DL25ZG0032,86.2,22.0,CCS2,True
+EVrikshaw0033,rikshaw,Kinetic Safar Smart,RJ77WL0033,6.6,10.9,Bharat-AC001,True
+EVbike0034,bike,Bajaj Chetak,UP94TV0034,7.2,4.8,Bharat-AC001,True
+EVcar0035,car,Tata Nexon EV,MH03FL0035,55.6,1.0,Type2,True
+EVrikshaw0036,rikshaw,Lohia Narain DX,DL03NS0036,13.7,5.8,Bharat-AC001,True
+EVcar0037,car,Hyundai Kona Electric,GJ38GW0037,99.5,1.0,Type2,True
+EVbike0038,bike,River Indie,TS57RJ0038,3.0,1.2,Type2,True
+EVcar0039,car,Mahindra XUV400,MH19SD0039,37.1,2.3,Type2,True
+EVcar0040,car,Tata Punch EV,TS82AK0040,36.4,7.2,CCS2,True
+EVcar0041,car,Tata Tiago EV,DL23TZ0041,69.5,7.2,Type2,True
+EVcar0042,car,Tesla Model Y,GJ28CV0042,106.8,22.0,Type2,True
+EVcar0043,car,Hyundai Kona Electric,TN84ZA0043,60.7,11.0,CCS2,True
+EVbike0044,bike,Hero Vida V1,TS34JD0044,11.3,6.4,Bharat-AC001,True
+EVrikshaw0045,rikshaw,Mahindra Treo,KL35JZ0045,5.3,5.8,Type2,True
+EVcar0046,car,Mahindra XUV400,KA33MV0046,86.7,2.3,CCS2,True
+EVcar0047,car,Tata Punch EV,GJ89CZ0047,49.5,2.3,Type2,True
+EVcar0048,car,Tata Tiago EV,KL13HG0048,89.6,1.0,CCS2,True
+EVcar0049,car,MG ZS EV,KL69ME0049,91.3,1.0,Type2,True
+EVrikshaw0050,rikshaw,Kinetic Safar Smart,UP81TC0050,12.7,3.8,Bharat-AC001,True
+EVbike0051,bike,Ola S1 Pro,MH04BP0051,9.6,4.7,Type2,True
+EVbike0052,bike,Bajaj Chetak,DL17YD0052,11.9,6.8,Type2,True
+EVcar0053,car,Tata Punch EV,KA71DR0053,93.2,11.0,Type2,True
+EVcar0054,car,BYD Atto 3,RJ64ZM0054,33.5,22.0,Type2,True
+EVrikshaw0055,rikshaw,Atul Elite Cargo,MH01JK0055,14.6,4.5,Bharat-AC001,True
+EVrikshaw0056,rikshaw,Euler HiLoad EV,DL49RH0056,13.8,10.7,Bharat-AC001,True
+EVbike0057,bike,Ampere Nexus,DL20XR0057,4.1,1.8,Bharat-AC001,True
+EVrikshaw0058,rikshaw,Mahindra Treo,AP95GC0058,11.6,3.8,Bharat-AC001,True
+EVcar0059,car,Tata Punch EV,DL86DB0059,92.1,7.2,Type2,True
+EVrikshaw0060,rikshaw,Bajaj RE E-Tec,AP09VW0060,6.8,3.4,Type2,True
+EVcar0061,car,Tata Nexon EV,MH35YZ0061,74.3,22.0,Type2,True
+EVcar0062,car,Tata Tiago EV,TN13ZR0062,95.7,11.0,Type2,True
+EVbike0063,bike,Ola S1 Pro,KL96MU0063,4.0,7.2,Type2,True
+EVcar0064,car,MG ZS EV,UP18FZ0064,32.8,22.0,Type2,True
+EVcar0065,car,Citroen eC3,KA84WT0065,92.3,11.0,Type2,True
+EVrikshaw0066,rikshaw,YC Electric Yatri,RJ81DD0066,8.1,9.6,Type2,True
+EVcar0067,car,MG ZS EV,DL13NN0067,101.8,7.4,CCS2,True
+EVcar0068,car,BYD Atto 3,KA44TU0068,41.1,11.0,Type2,True
+EVcar0069,car,Citroen eC3,KL54PP0069,94.4,7.4,CCS2,True
+EVcar0070,car,Tata Tiago EV,DL74HR0070,74.2,3.3,CCS2,True
+EVrikshaw0071,rikshaw,Mahindra Treo,RJ06NF0071,10.1,7.4,Bharat-AC001,True
+EVrikshaw0072,rikshaw,Bajaj RE E-Tec,AP44WV0072,10.2,8.9,Bharat-AC001,True
+EVbike0073,bike,TVS iQube,UP73PE0073,2.5,5.7,Type2,True
+EVrikshaw0074,rikshaw,Atul Elite Cargo,KL55NP0074,7.2,7.7,Type2,True
+EVcar0075,car,Citroen eC3,RJ45GT0075,34.9,2.3,CCS2,True
+EVcar0076,car,Tesla Model Y,RJ77BL0076,32.1,1.0,Type2,True
+EVbike0077,bike,Ather 450X,RJ16US0077,3.6,4.1,Bharat-AC001,True
+EVrikshaw0078,rikshaw,Bajaj RE E-Tec,DL53MA0078,5.1,6.6,Bharat-AC001,True
+EVcar0079,car,Tata Tiago EV,RJ71RS0079,32.6,1.0,Type2,True
+EVcar0080,car,Tata Punch EV,KL15EV0080,35.4,2.3,Type2,True
+EVcar0081,car,Mahindra XUV400,RJ13SM0081,62.5,7.2,CCS2,True
+EVcar0082,car,Tata Punch EV,GJ03JF0082,67.9,11.0,Type2,True
+EVbike0083,bike,Simple One,DL26DS0083,5.2,7.2,Type2,True
+EVcar0084,car,MG ZS EV,GJ31WA0084,87.6,11.0,Type2,True
+EVcar0085,car,Hyundai Kona Electric,TN74DL0085,91.1,11.0,Type2,True
+EVbike0086,bike,Ampere Nexus,DL46BH0086,6.2,2.0,Type2,True
+EVbike0087,bike,Ather 450X,GJ80LX0087,4.1,6.9,Type2,True
+EVbike0088,bike,Bajaj Chetak,GJ08CW0088,8.5,6.7,Type2,True
+EVrikshaw0089,rikshaw,Piaggio Ape E-City,KA15KW0089,16.0,7.6,Bharat-AC001,True
+EVbike0090,bike,Bajaj Chetak,KA04YE0090,9.2,1.3,Bharat-AC001,True
+EVbike0091,bike,Bajaj Chetak,TS69YS0091,3.4,4.2,Bharat-AC001,True
+EVbike0092,bike,Ola S1 Pro,KA16AW0092,9.3,1.1,Bharat-AC001,True
+EVbike0093,bike,Ola S1 Pro,MH70ZH0093,5.8,7.3,Bharat-AC001,True
+EVbike0094,bike,Bajaj Chetak,UP21UH0094,6.9,3.6,Bharat-AC001,True
+EVbike0095,bike,Ather 450X,DL60AT0095,11.4,2.5,Type2,True
+EVcar0096,car,Citroen eC3,AP56UT0096,103.5,3.3,Type2,True
+EVcar0097,car,Tata Tiago EV,KL81FB0097,91.3,2.3,Type2,True
+EVcar0098,car,Tata Punch EV,RJ71MN0098,77.4,1.0,CCS2,True
+EVrikshaw0099,rikshaw,Atul Elite Cargo,AP71JD0099,11.4,7.3,Bharat-AC001,True
+EVcar0100,car,Mahindra XUV400,KA13ZR0100,57.3,7.4,CCS2,True
+EVcar0101,car,Hyundai Kona Electric,DL85MV0101,99.5,11.0,Type2,True
+EVcar0102,car,BYD Atto 3,KL09MG0102,57.1,7.4,CCS2,True
+EVrikshaw0103,rikshaw,Kinetic Safar Smart,RJ22TP0103,11.6,6.0,Bharat-AC001,True
+EVcar0104,car,Tata Nexon EV,DL50MX0104,70.9,22.0,CCS2,True
+EVbike0105,bike,River Indie,AP99PB0105,11.4,3.5,Bharat-AC001,True
+EVbike0106,bike,Simple One,KL14LF0106,3.3,4.2,Type2,True
+EVrikshaw0107,rikshaw,Piaggio Ape E-City,DL83MT0107,8.7,8.4,Bharat-AC001,True
+EVcar0108,car,Tata Punch EV,MH88XS0108,86.7,7.4,CCS2,True
+EVrikshaw0109,rikshaw,Bajaj RE E-Tec,UP39ZJ0109,8.2,4.2,Type2,True
+EVbike0110,bike,Hero Vida V1,UP73FJ0110,6.1,5.4,Type2,True
+EVcar0111,car,BYD Atto 3,AP87AW0111,93.2,1.0,Type2,True
+EVbike0112,bike,Simple One,GJ08VS0112,9.0,3.6,Type2,True
+EVrikshaw0113,rikshaw,Kinetic Safar Smart,AP44DL0113,17.2,8.5,Type2,True
+EVcar0114,car,Mahindra XUV400,UP69YX0114,33.1,3.3,Type2,True
+EVcar0115,car,Hyundai Kona Electric,TS36CG0115,41.1,7.4,Type2,True
+EVcar0116,car,Tesla Model Y,UP05DH0116,75.5,11.0,CCS2,True
+EVcar0117,car,Tata Punch EV,KL97LE0117,75.2,7.4,Type2,True
+EVbike0118,bike,River Indie,DL50BE0118,11.8,5.5,Bharat-AC001,True
+EVcar0119,car,Hyundai Kona Electric,KL04KX0119,49.9,7.2,CCS2,True
+EVcar0120,car,MG ZS EV,KL67UH0120,59.6,3.3,Type2,True
+EVcar0121,car,Tata Nexon EV,MH38CE0121,76.9,1.0,CCS2,True
+EVbike0122,bike,Simple One,AP79LU0122,2.5,6.9,Type2,True
+EVcar0123,car,Tesla Model Y,DL60VT0123,86.5,7.2,Type2,True
+EVcar0124,car,BYD Atto 3,KA01MG0124,70.1,11.0,CCS2,True
+EVrikshaw0125,rikshaw,Bajaj RE E-Tec,TN36UB0125,15.5,4.3,Type2,True
+EVcar0126,car,Tesla Model Y,AP11WW0126,45.3,7.2,Type2,True
+EVbike0127,bike,TVS iQube,UP30NC0127,7.1,6.2,Bharat-AC001,True
+EVcar0128,car,Citroen eC3,KA67DN0128,82.0,7.4,Type2,True
+EVbike0129,bike,Ampere Nexus,KA32NY0129,8.4,4.3,Bharat-AC001,True
+EVcar0130,car,Mahindra XUV400,KA85AB0130,97.9,7.2,Type2,True
+EVcar0131,car,Tata Tiago EV,AP01ET0131,75.6,22.0,CCS2,True
+EVrikshaw0132,rikshaw,Atul Elite Cargo,DL03MH0132,8.0,2.9,Bharat-AC001,True
+EVcar0133,car,Tata Tiago EV,AP28UH0133,78.6,2.3,CCS2,True
+EVcar0134,car,Mahindra XUV400,TS90CJ0134,47.0,7.2,CCS2,True
+EVrikshaw0135,rikshaw,Atul Elite Cargo,KL34LT0135,15.5,9.7,Type2,True
+EVcar0136,car,MG ZS EV,AP71KX0136,81.2,7.2,CCS2,True
+EVbike0137,bike,Ola S1 Pro,RJ82SX0137,2.5,5.5,Type2,True
+EVbike0138,bike,Hero Vida V1,DL48YT0138,7.8,1.6,Type2,True
+EVbike0139,bike,River Indie,DL28WH0139,8.0,3.1,Bharat-AC001,True
+EVcar0140,car,Tata Tiago EV,GJ86AY0140,88.7,3.3,Type2,True
+EVrikshaw0141,rikshaw,Piaggio Ape E-City,RJ82VM0141,8.9,2.8,Type2,True
+EVcar0142,car,Tata Punch EV,RJ58ZY0142,43.3,7.4,CCS2,True
+EVrikshaw0143,rikshaw,Kinetic Safar Smart,KL01EM0143,17.4,7.9,Type2,True
+EVbike0144,bike,Ola S1 Pro,AP79LF0144,3.6,3.6,Bharat-AC001,True
+EVbike0145,bike,River Indie,UP91VZ0145,6.2,3.2,Type2,True
+EVbike0146,bike,TVS iQube,TN47DU0146,10.5,6.8,Type2,True
+EVrikshaw0147,rikshaw,Lohia Narain DX,MH45GD0147,5.1,4.6,Bharat-AC001,True
+EVcar0148,car,Mahindra XUV400,GJ18PG0148,49.3,2.3,CCS2,True
+EVcar0149,car,Tata Punch EV,RJ27GN0149,43.2,22.0,Type2,True
+EVrikshaw0150,rikshaw,Mahindra Treo,KL27FH0150,15.2,2.9,Type2,True
+EVcar0151,car,Tata Punch EV,KA57JD0151,69.6,3.3,CCS2,True
+EVbike0152,bike,Bajaj Chetak,DL39RP0152,5.4,1.5,Bharat-AC001,True
+EVrikshaw0153,rikshaw,Piaggio Ape E-City,TN93BJ0153,14.9,2.0,Type2,True
+EVcar0154,car,Mahindra XUV400,KA55RB0154,67.5,22.0,Type2,True
+EVcar0155,car,Mahindra XUV400,MH19EZ0155,34.2,2.3,Type2,True
+EVbike0156,bike,Ola S1 Pro,RJ73SR0156,3.8,6.5,Type2,True
+EVcar0157,car,Hyundai Kona Electric,UP31PL0157,86.9,2.3,Type2,True
+EVbike0158,bike,River Indie,UP70VU0158,9.7,2.6,Bharat-AC001,True
+EVcar0159,car,MG ZS EV,RJ84HF0159,62.1,3.3,Type2,True
+EVcar0160,car,Hyundai Kona Electric,AP92ML0160,59.2,7.4,CCS2,True
+EVcar0161,car,Hyundai Kona Electric,AP90KR0161,101.1,22.0,Type2,True
+EVcar0162,car,Tata Punch EV,KL98MA0162,77.1,7.4,CCS2,True
+EVcar0163,car,Citroen eC3,TS46DL0163,87.0,7.4,CCS2,True
+EVcar0164,car,Tata Tiago EV,KL52AP0164,86.2,2.3,Type2,True
+EVrikshaw0165,rikshaw,YC Electric Yatri,RJ83RG0165,9.9,3.1,Type2,True
+EVbike0166,bike,TVS iQube,MH26XT0166,6.2,2.6,Type2,True
+EVcar0167,car,Tata Punch EV,KA05DH0167,32.9,7.2,Type2,True
+EVcar0168,car,MG ZS EV,AP14XG0168,82.1,1.0,CCS2,True
+EVcar0169,car,Mahindra XUV400,TS66WM0169,53.0,3.3,Type2,True
+EVrikshaw0170,rikshaw,Mahindra Treo,UP42UK0170,8.1,2.2,Bharat-AC001,True
+EVcar0171,car,BYD Atto 3,TS37GE0171,94.5,11.0,Type2,True
+EVcar0172,car,Tata Punch EV,RJ60YH0172,69.9,22.0,Type2,True
+EVcar0173,car,Tata Nexon EV,UP23SV0173,75.1,7.2,CCS2,True
+EVcar0174,car,Hyundai Kona Electric,TS35NK0174,61.2,7.4,CCS2,True
+EVcar0175,car,Tata Nexon EV,RJ35GC0175,102.7,7.2,CCS2,True
+EVbike0176,bike,Ola S1 Pro,KA01ZG0176,2.0,6.8,Type2,True
+EVrikshaw0177,rikshaw,Mahindra Treo,MH69SD0177,12.1,3.3,Type2,True
+EVrikshaw0178,rikshaw,YC Electric Yatri,UP69PL0178,17.3,5.0,Type2,True
+EVcar0179,car,Citroen eC3,UP81ES0179,53.3,2.3,CCS2,True
+EVcar0180,car,Tata Punch EV,KL25XA0180,43.3,1.0,CCS2,True
+EVcar0181,car,BYD Atto 3,GJ12ZP0181,93.9,22.0,CCS2,True
+EVrikshaw0182,rikshaw,Atul Elite Cargo,TS84BA0182,4.7,8.6,Bharat-AC001,True
+EVcar0183,car,MG ZS EV,GJ64CC0183,102.2,3.3,CCS2,True
+EVbike0184,bike,Simple One,GJ63VW0184,6.9,4.1,Type2,True
+EVcar0185,car,Tesla Model Y,MH86RR0185,71.8,2.3,CCS2,True
+EVcar0186,car,Hyundai Kona Electric,UP37TE0186,40.7,22.0,CCS2,True
+EVcar0187,car,Tata Punch EV,MH32EE0187,101.6,1.0,Type2,True
+EVcar0188,car,Tata Punch EV,GJ58YD0188,90.2,11.0,Type2,True
+EVbike0189,bike,Ola S1 Pro,TN13LC0189,10.2,6.6,Type2,True
+EVrikshaw0190,rikshaw,Lohia Narain DX,MH05DS0190,11.2,7.5,Type2,True
+EVbike0191,bike,Hero Vida V1,KL08SY0191,7.7,3.4,Type2,True
+EVrikshaw0192,rikshaw,Bajaj RE E-Tec,KL18LZ0192,16.6,8.9,Type2,True
+EVcar0193,car,MG ZS EV,KA44SU0193,84.3,11.0,CCS2,True
+EVcar0194,car,Mahindra XUV400,UP58DF0194,51.5,2.3,Type2,True
+EVrikshaw0195,rikshaw,Bajaj RE E-Tec,MH35RA0195,16.1,9.0,Bharat-AC001,True
+EVcar0196,car,Citroen eC3,DL26LT0196,65.4,7.2,Type2,True
+EVrikshaw0197,rikshaw,Bajaj RE E-Tec,UP98FM0197,4.2,8.5,Type2,True
+EVcar0198,car,Citroen eC3,TN23GM0198,65.7,11.0,Type2,True
+EVrikshaw0199,rikshaw,Mahindra Treo,TN68PA0199,9.6,3.0,Type2,True
+EVrikshaw0200,rikshaw,Kinetic Safar Smart,KA55PW0200,14.6,2.2,Type2,True
+EVbike0201,bike,Ola S1 Pro,KA87CD0201,10.3,2.9,Bharat-AC001,True
+EVcar0202,car,Tata Tiago EV,GJ17JY0202,74.9,7.2,CCS2,True
+EVcar0203,car,Tata Punch EV,DL34WS0203,61.5,1.0,CCS2,True
+EVcar0204,car,Tesla Model Y,RJ71FE0204,36.4,7.2,Type2,True
+EVcar0205,car,Tesla Model Y,RJ51FU0205,61.2,7.4,CCS2,True
+EVcar0206,car,Citroen eC3,RJ78UN0206,79.3,1.0,CCS2,True
+EVbike0207,bike,Hero Vida V1,DL83YA0207,11.0,3.7,Bharat-AC001,True
+EVcar0208,car,Tata Punch EV,DL81YN0208,86.2,7.2,Type2,True
+EVcar0209,car,Hyundai Kona Electric,MH01NL0209,101.0,3.3,CCS2,True
+EVcar0210,car,Mahindra XUV400,KL56YA0210,92.6,11.0,Type2,True
+EVbike0211,bike,Bajaj Chetak,RJ08FB0211,7.2,4.6,Bharat-AC001,True
+EVcar0212,car,Tata Tiago EV,KA73ED0212,105.0,2.3,CCS2,True
+EVcar0213,car,MG ZS EV,DL75HW0213,102.1,7.4,Type2,True
+EVrikshaw0214,rikshaw,Piaggio Ape E-City,UP91LX0214,17.8,4.7,Type2,True
+EVrikshaw0215,rikshaw,Mahindra Treo,KA48GV0215,14.1,3.4,Type2,True
+EVrikshaw0216,rikshaw,YC Electric Yatri,RJ41MN0216,5.4,2.2,Type2,True
+EVbike0217,bike,Ampere Nexus,KL32JE0217,5.5,7.1,Bharat-AC001,True
+EVrikshaw0218,rikshaw,Bajaj RE E-Tec,TN67XB0218,9.4,7.5,Bharat-AC001,True
+EVbike0219,bike,Ather 450X,RJ71TB0219,5.7,6.5,Bharat-AC001,True
+EVrikshaw0220,rikshaw,YC Electric Yatri,UP84DU0220,7.7,10.4,Bharat-AC001,True
+EVbike0221,bike,Ather 450X,KA17NZ0221,3.5,3.0,Bharat-AC001,True
+EVcar0222,car,Tata Punch EV,TS53HH0222,87.3,2.3,CCS2,True
+EVcar0223,car,Mahindra XUV400,KA87HY0223,85.5,22.0,CCS2,True
+EVbike0224,bike,Simple One,TN84ZM0224,11.5,3.6,Bharat-AC001,True
+EVbike0225,bike,Ather 450X,MH29EB0225,3.7,5.7,Type2,True
+EVcar0226,car,Tesla Model Y,TN76HY0226,46.7,1.0,CCS2,True
+EVcar0227,car,Tesla Model Y,KA46CU0227,30.4,7.4,Type2,True
+EVrikshaw0228,rikshaw,YC Electric Yatri,DL94VZ0228,11.4,2.7,Type2,True
+EVcar0229,car,Citroen eC3,TN87SW0229,71.2,22.0,Type2,True
+EVrikshaw0230,rikshaw,YC Electric Yatri,TN16YA0230,9.1,3.2,Bharat-AC001,True
+EVcar0231,car,Tata Nexon EV,TS06SU0231,43.2,11.0,CCS2,True
+EVbike0232,bike,Ather 450X,RJ09XZ0232,5.5,5.4,Type2,True
+EVcar0233,car,Tata Tiago EV,RJ97DW0233,71.5,11.0,Type2,True
+EVrikshaw0234,rikshaw,Mahindra Treo,MH14TH0234,9.6,10.7,Type2,True
+EVbike0235,bike,TVS iQube,KA29VJ0235,9.1,6.0,Bharat-AC001,True
+EVrikshaw0236,rikshaw,Piaggio Ape E-City,AP63JY0236,17.0,2.8,Bharat-AC001,True
+EVcar0237,car,Tata Punch EV,RJ18PM0237,30.6,7.4,Type2,True
+EVbike0238,bike,Ola S1 Pro,MH92CY0238,8.4,7.2,Bharat-AC001,True
+EVrikshaw0239,rikshaw,Bajaj RE E-Tec,KL20SW0239,6.0,6.3,Type2,True
+EVbike0240,bike,River Indie,TS54ZC0240,4.5,6.3,Bharat-AC001,True
+EVbike0241,bike,Hero Vida V1,RJ67MK0241,7.6,6.3,Bharat-AC001,True
+EVrikshaw0242,rikshaw,YC Electric Yatri,TS14XL0242,17.0,3.8,Type2,True
+EVbike0243,bike,Bajaj Chetak,UP07YN0243,10.2,3.0,Bharat-AC001,True
+EVrikshaw0244,rikshaw,Mahindra Treo,TN64AN0244,6.0,10.7,Type2,True
+EVbike0245,bike,Bajaj Chetak,AP73CR0245,4.5,7.1,Bharat-AC001,True
+EVbike0246,bike,Ola S1 Pro,KA75NL0246,2.5,1.7,Type2,True
+EVbike0247,bike,Ola S1 Pro,TN63LA0247,3.6,4.5,Type2,True
+EVcar0248,car,Tesla Model Y,KL60WM0248,65.9,2.3,CCS2,True
+EVrikshaw0249,rikshaw,Euler HiLoad EV,TN59PR0249,5.0,2.4,Type2,True
+EVcar0250,car,Mahindra XUV400,UP11AJ0250,106.0,11.0,CCS2,True
+EVrikshaw0251,rikshaw,Mahindra Treo,DL16VS0251,12.9,4.3,Type2,True
+EVrikshaw0252,rikshaw,Atul Elite Cargo,KL43GJ0252,4.5,4.6,Bharat-AC001,True
+EVcar0253,car,Tata Tiago EV,UP98VL0253,50.7,7.2,Type2,True
+EVrikshaw0254,rikshaw,Bajaj RE E-Tec,UP86MJ0254,7.6,7.1,Type2,True
+EVcar0255,car,Tata Nexon EV,UP81YK0255,97.5,7.2,CCS2,True
+EVbike0256,bike,Bajaj Chetak,KL49EU0256,9.2,6.5,Bharat-AC001,True
+EVrikshaw0257,rikshaw,YC Electric Yatri,AP06ZF0257,12.3,7.4,Type2,True
+EVcar0258,car,Mahindra XUV400,DL39AR0258,51.9,7.4,Type2,True
+EVcar0259,car,Tata Punch EV,UP64TD0259,59.9,11.0,Type2,True
+EVbike0260,bike,Ola S1 Pro,KL77NA0260,10.9,4.0,Type2,True
+EVcar0261,car,Tata Tiago EV,TS25TY0261,62.0,22.0,Type2,True
+EVbike0262,bike,Ather 450X,MH12HG0262,4.7,4.2,Type2,True
+EVcar0263,car,Tesla Model Y,MH83ST0263,81.6,2.3,Type2,True
+EVcar0264,car,BYD Atto 3,KL25WK0264,78.6,22.0,Type2,True
+EVrikshaw0265,rikshaw,Piaggio Ape E-City,KA85VS0265,17.2,2.9,Bharat-AC001,True
+EVcar0266,car,Hyundai Kona Electric,RJ71AS0266,80.7,22.0,CCS2,True
+EVrikshaw0267,rikshaw,Lohia Narain DX,MH03BR0267,10.7,3.8,Bharat-AC001,True
+EVbike0268,bike,River Indie,AP63WN0268,8.9,4.2,Type2,True
+EVbike0269,bike,Bajaj Chetak,MH14PB0269,3.0,4.2,Bharat-AC001,True
+EVbike0270,bike,Simple One,GJ81MF0270,3.3,4.1,Bharat-AC001,True
+EVrikshaw0271,rikshaw,Mahindra Treo,AP10LP0271,17.6,2.3,Type2,True
+EVcar0272,car,Tata Tiago EV,RJ41VV0272,31.7,1.0,CCS2,True
+EVrikshaw0273,rikshaw,Lohia Narain DX,RJ19RU0273,5.3,7.3,Bharat-AC001,True
+EVrikshaw0274,rikshaw,Atul Elite Cargo,RJ81AW0274,10.6,5.8,Type2,True
+EVcar0275,car,Tesla Model Y,AP69SB0275,75.3,2.3,CCS2,True
+EVbike0276,bike,Ampere Nexus,AP88EB0276,9.1,4.3,Type2,True
+EVrikshaw0277,rikshaw,Piaggio Ape E-City,RJ71SF0277,16.9,3.0,Bharat-AC001,True
+EVcar0278,car,Hyundai Kona Electric,TS01AP0278,92.2,3.3,CCS2,True
+EVcar0279,car,Hyundai Kona Electric,UP86JX0279,52.2,22.0,CCS2,True
+EVcar0280,car,Hyundai Kona Electric,KL63NU0280,56.8,1.0,Type2,True
+EVrikshaw0281,rikshaw,Kinetic Safar Smart,KL62NF0281,6.0,4.9,Type2,True
+EVcar0282,car,Tata Nexon EV,MH92ML0282,65.0,3.3,Type2,True
+EVbike0283,bike,Bajaj Chetak,RJ61HX0283,10.6,2.7,Bharat-AC001,True
+EVbike0284,bike,River Indie,DL80FF0284,5.5,3.1,Type2,True
+EVrikshaw0285,rikshaw,Mahindra Treo,RJ58EV0285,14.3,6.9,Type2,True
+EVcar0286,car,Hyundai Kona Electric,TS77EP0286,97.7,2.3,Type2,True
+EVcar0287,car,Tata Punch EV,TS70PA0287,84.8,1.0,CCS2,True
+EVbike0288,bike,Ather 450X,RJ93DJ0288,8.4,4.4,Type2,True
+EVbike0289,bike,Ampere Nexus,KL59ZT0289,10.3,1.7,Bharat-AC001,True
+EVcar0290,car,MG ZS EV,TN97SR0290,59.2,3.3,Type2,True
+EVcar0291,car,Tata Nexon EV,RJ53MP0291,72.1,7.2,Type2,True
+EVcar0292,car,Tata Nexon EV,MH35GX0292,56.8,3.3,Type2,True
+EVcar0293,car,Tata Nexon EV,DL54TD0293,89.3,2.3,Type2,True
+EVrikshaw0294,rikshaw,Atul Elite Cargo,DL37GZ0294,6.0,2.6,Type2,True
+EVrikshaw0295,rikshaw,Atul Elite Cargo,UP01UV0295,17.2,10.9,Bharat-AC001,True
+EVrikshaw0296,rikshaw,Euler HiLoad EV,TN14LA0296,4.3,8.1,Type2,True
+EVcar0297,car,Tata Punch EV,RJ70SU0297,76.2,2.3,Type2,True
+EVcar0298,car,BYD Atto 3,GJ70YR0298,109.4,11.0,Type2,True
+EVcar0299,car,Tata Nexon EV,KA34FB0299,90.2,22.0,CCS2,True
+EVcar0300,car,MG ZS EV,AP90UD0300,93.4,7.2,CCS2,True
+EVbike0301,bike,Ather 450X,DL01VN0301,10.2,5.5,Type2,True
+EVcar0302,car,BYD Atto 3,KL19ZH0302,99.2,7.4,Type2,True
+EVrikshaw0303,rikshaw,Euler HiLoad EV,KA98KJ0303,13.6,8.4,Bharat-AC001,True
+EVcar0304,car,MG ZS EV,UP97BD0304,72.8,11.0,CCS2,True
+EVcar0305,car,MG ZS EV,AP06DB0305,75.1,3.3,CCS2,True
+EVcar0306,car,Mahindra XUV400,AP57BJ0306,95.1,2.3,Type2,True
+EVrikshaw0307,rikshaw,Kinetic Safar Smart,RJ17PK0307,11.4,6.5,Bharat-AC001,True
+EVbike0308,bike,River Indie,AP89VV0308,5.1,6.8,Bharat-AC001,True
+EVcar0309,car,Hyundai Kona Electric,RJ54NC0309,44.4,22.0,Type2,True
+EVcar0310,car,BYD Atto 3,UP50YN0310,45.6,11.0,CCS2,True
+EVcar0311,car,Mahindra XUV400,DL92WD0311,81.2,2.3,Type2,True
+EVcar0312,car,MG ZS EV,AP79AK0312,86.7,2.3,CCS2,True
+EVrikshaw0313,rikshaw,Bajaj RE E-Tec,MH13LH0313,10.6,9.6,Type2,True
+EVcar0314,car,Hyundai Kona Electric,KL13PG0314,58.8,22.0,Type2,True
+EVbike0315,bike,Ampere Nexus,GJ84UM0315,6.4,2.6,Bharat-AC001,True
+EVcar0316,car,Mahindra XUV400,GJ10LY0316,70.8,1.0,CCS2,True
+EVcar0317,car,Citroen eC3,RJ08HV0317,104.1,3.3,CCS2,True
+EVcar0318,car,Tata Nexon EV,GJ39XF0318,80.2,1.0,Type2,True
+EVcar0319,car,Mahindra XUV400,GJ09TG0319,34.5,7.4,CCS2,True
+EVcar0320,car,Tata Tiago EV,MH40BR0320,49.7,2.3,Type2,True
+EVcar0321,car,Hyundai Kona Electric,GJ55XL0321,96.0,2.3,CCS2,True
+EVcar0322,car,BYD Atto 3,KL08TJ0322,85.4,1.0,Type2,True
+EVcar0323,car,BYD Atto 3,DL25ND0323,30.4,2.3,Type2,True
+EVrikshaw0324,rikshaw,Lohia Narain DX,KL17CU0324,15.3,4.2,Type2,True
+EVcar0325,car,Tata Tiago EV,KA07EJ0325,65.5,22.0,CCS2,True
+EVcar0326,car,Hyundai Kona Electric,TN72JX0326,57.8,7.2,Type2,True
+EVbike0327,bike,Simple One,MH87KY0327,4.6,1.5,Bharat-AC001,True
+EVcar0328,car,BYD Atto 3,TN39MG0328,99.5,11.0,CCS2,True
+EVbike0329,bike,River Indie,RJ28BS0329,7.9,5.9,Type2,True
+EVbike0330,bike,Ampere Nexus,RJ44EP0330,3.9,5.5,Bharat-AC001,True
+EVcar0331,car,BYD Atto 3,RJ72GM0331,34.8,11.0,CCS2,True
+EVcar0332,car,Tata Tiago EV,TS83BD0332,43.0,11.0,Type2,True
+EVcar0333,car,Mahindra XUV400,UP78SC0333,71.0,11.0,Type2,True
+EVbike0334,bike,Hero Vida V1,UP86YR0334,7.9,1.8,Bharat-AC001,True
+EVbike0335,bike,Ather 450X,AP88KW0335,4.4,4.1,Type2,True
+EVbike0336,bike,Hero Vida V1,UP75HG0336,7.1,5.0,Bharat-AC001,True
+EVrikshaw0337,rikshaw,Atul Elite Cargo,MH67WR0337,5.3,2.7,Type2,True
+EVcar0338,car,BYD Atto 3,RJ45BY0338,96.9,3.3,CCS2,True
+EVcar0339,car,Mahindra XUV400,DL53LT0339,43.8,3.3,CCS2,True
+EVcar0340,car,BYD Atto 3,RJ80EF0340,108.5,7.2,Type2,True
+EVcar0341,car,Mahindra XUV400,GJ08RK0341,88.7,7.4,CCS2,True
+EVbike0342,bike,Ampere Nexus,GJ08RN0342,3.3,4.7,Bharat-AC001,True
+EVcar0343,car,Citroen eC3,TS19AU0343,81.8,22.0,Type2,True
+EVbike0344,bike,Ola S1 Pro,KA51SP0344,11.9,6.0,Type2,True
+EVcar0345,car,Tata Punch EV,KL23RV0345,107.7,7.2,Type2,True
+EVrikshaw0346,rikshaw,Kinetic Safar Smart,TN61CS0346,16.9,7.9,Type2,True
+EVcar0347,car,Mahindra XUV400,GJ77AV0347,41.8,1.0,CCS2,True
+EVrikshaw0348,rikshaw,Bajaj RE E-Tec,MH51EJ0348,17.5,8.3,Bharat-AC001,True
+EVcar0349,car,MG ZS EV,RJ45UG0349,43.6,22.0,Type2,True
+EVrikshaw0350,rikshaw,YC Electric Yatri,DL61KA0350,7.8,4.9,Type2,True
+EVcar0351,car,Tata Nexon EV,MH24BK0351,105.3,7.4,Type2,True
+EVcar0352,car,Tesla Model Y,UP11GF0352,60.4,7.2,Type2,True
+EVrikshaw0353,rikshaw,YC Electric Yatri,MH51YP0353,12.4,7.0,Bharat-AC001,True
+EVbike0354,bike,Ather 450X,MH42CP0354,11.1,6.9,Type2,True
+EVcar0355,car,Tata Tiago EV,MH29BH0355,52.7,1.0,Type2,True
+EVcar0356,car,Mahindra XUV400,MH22EW0356,69.1,3.3,CCS2,True
+EVcar0357,car,Tata Nexon EV,UP50AK0357,105.9,7.4,Type2,True
+EVcar0358,car,Tata Punch EV,KA89DC0358,72.1,7.2,Type2,True
+EVbike0359,bike,Bajaj Chetak,GJ68JW0359,8.9,2.8,Bharat-AC001,True
+EVbike0360,bike,Bajaj Chetak,RJ92SD0360,3.9,2.8,Bharat-AC001,True
+EVcar0361,car,Tesla Model Y,DL63UF0361,49.9,3.3,Type2,True
+EVbike0362,bike,Ather 450X,AP37MT0362,3.3,2.4,Bharat-AC001,True
+EVcar0363,car,Citroen eC3,DL42ZM0363,74.6,3.3,Type2,True
+EVrikshaw0364,rikshaw,Piaggio Ape E-City,KA29UY0364,5.6,7.5,Bharat-AC001,True
+EVcar0365,car,Mahindra XUV400,UP21BR0365,49.8,3.3,Type2,True
+EVbike0366,bike,Ola S1 Pro,UP31CN0366,10.2,3.8,Type2,True
+EVcar0367,car,BYD Atto 3,DL89UD0367,35.4,11.0,CCS2,True
+EVrikshaw0368,rikshaw,YC Electric Yatri,TS63ZT0368,7.8,3.0,Bharat-AC001,True
+EVrikshaw0369,rikshaw,Bajaj RE E-Tec,GJ79LL0369,8.1,10.6,Type2,True
+EVrikshaw0370,rikshaw,Piaggio Ape E-City,UP63SW0370,14.5,9.8,Bharat-AC001,True
+EVrikshaw0371,rikshaw,Kinetic Safar Smart,UP85DZ0371,8.4,5.8,Type2,True
+EVrikshaw0372,rikshaw,Bajaj RE E-Tec,AP02TA0372,8.2,7.7,Bharat-AC001,True
+EVcar0373,car,Citroen eC3,KA23RS0373,41.0,1.0,CCS2,True
+EVbike0374,bike,River Indie,UP94WH0374,9.8,7.2,Type2,True
+EVcar0375,car,Tesla Model Y,GJ72HB0375,94.5,1.0,CCS2,True
+EVcar0376,car,Tesla Model Y,KL29BF0376,81.6,3.3,CCS2,True
+EVcar0377,car,Citroen eC3,DL49MC0377,78.4,7.4,CCS2,True
+EVrikshaw0378,rikshaw,Euler HiLoad EV,AP94KM0378,17.9,8.7,Bharat-AC001,True
+EVbike0379,bike,Ola S1 Pro,RJ45GA0379,2.1,2.3,Type2,True
+EVcar0380,car,Tata Nexon EV,RJ75CB0380,108.9,7.2,Type2,True
+EVcar0381,car,Tata Tiago EV,UP07MH0381,49.2,2.3,Type2,True
+EVcar0382,car,Tata Nexon EV,RJ55BR0382,56.1,3.3,Type2,True
+EVcar0383,car,Tata Nexon EV,RJ95RP0383,71.6,3.3,CCS2,True
+EVcar0384,car,Hyundai Kona Electric,TS75DJ0384,60.8,1.0,CCS2,True
+EVrikshaw0385,rikshaw,Atul Elite Cargo,MH20YG0385,11.4,3.0,Bharat-AC001,True
+EVcar0386,car,Tata Punch EV,RJ50SS0386,103.6,7.4,Type2,True
+EVrikshaw0387,rikshaw,YC Electric Yatri,MH21TM0387,12.7,8.4,Bharat-AC001,True
+EVcar0388,car,Tata Punch EV,GJ89FF0388,81.5,11.0,Type2,True
+EVcar0389,car,Hyundai Kona Electric,MH73DL0389,88.3,3.3,Type2,True
+EVcar0390,car,Citroen eC3,GJ87KN0390,50.7,3.3,CCS2,True
+EVrikshaw0391,rikshaw,Euler HiLoad EV,TS52HK0391,13.1,8.8,Type2,True
+EVrikshaw0392,rikshaw,YC Electric Yatri,RJ75FY0392,14.9,9.3,Bharat-AC001,True
+EVrikshaw0393,rikshaw,Euler HiLoad EV,AP30VT0393,9.1,10.4,Bharat-AC001,True
+EVcar0394,car,Hyundai Kona Electric,RJ39XT0394,30.6,22.0,Type2,True
+EVcar0395,car,MG ZS EV,AP57YW0395,38.7,1.0,Type2,True
+EVrikshaw0396,rikshaw,Mahindra Treo,KL54AE0396,7.2,10.7,Type2,True
+EVcar0397,car,Hyundai Kona Electric,RJ99JH0397,34.9,7.2,CCS2,True
+EVrikshaw0398,rikshaw,Piaggio Ape E-City,TS70XT0398,17.1,4.1,Bharat-AC001,True
+EVcar0399,car,Tesla Model Y,UP25KC0399,59.3,1.0,CCS2,True
+EVcar0400,car,Citroen eC3,RJ03CD0400,35.9,22.0,Type2,True
+EVbike0401,bike,Ather 450X,GJ42NU0401,8.3,7.2,Type2,True
+EVcar0402,car,Tesla Model Y,TS80EM0402,74.1,1.0,CCS2,True
+EVcar0403,car,MG ZS EV,AP68VA0403,90.4,22.0,CCS2,True
+EVrikshaw0404,rikshaw,Mahindra Treo,TS85ZC0404,10.8,10.0,Type2,True
+EVcar0405,car,Tesla Model Y,TS71VC0405,80.9,1.0,CCS2,True
+EVrikshaw0406,rikshaw,Bajaj RE E-Tec,GJ26GV0406,7.7,9.9,Type2,True
+EVcar0407,car,Tata Nexon EV,GJ64DR0407,109.5,7.4,CCS2,True
+EVrikshaw0408,rikshaw,Lohia Narain DX,AP22KW0408,10.7,10.7,Bharat-AC001,True
+EVcar0409,car,BYD Atto 3,TS69YR0409,84.8,1.0,CCS2,True
+EVbike0410,bike,TVS iQube,TN67CE0410,10.3,6.2,Type2,True
+EVrikshaw0411,rikshaw,Piaggio Ape E-City,KL55DV0411,5.8,2.5,Type2,True
+EVrikshaw0412,rikshaw,YC Electric Yatri,RJ60ZD0412,12.4,7.9,Bharat-AC001,True
+EVcar0413,car,Tata Tiago EV,DL99JX0413,37.4,2.3,Type2,True
+EVbike0414,bike,Hero Vida V1,TS31XZ0414,8.6,4.6,Type2,True
+EVcar0415,car,Hyundai Kona Electric,TS27WF0415,107.2,3.3,CCS2,True
+EVbike0416,bike,River Indie,TS84HG0416,7.4,5.4,Type2,True
+EVcar0417,car,Tata Tiago EV,TN22BW0417,79.7,7.2,Type2,True
+EVcar0418,car,Hyundai Kona Electric,AP37KS0418,80.9,11.0,CCS2,True
+EVcar0419,car,Mahindra XUV400,GJ39MU0419,62.2,1.0,CCS2,True
+EVrikshaw0420,rikshaw,Lohia Narain DX,RJ16JX0420,9.7,2.3,Bharat-AC001,True
+EVcar0421,car,BYD Atto 3,AP98PX0421,97.5,7.2,CCS2,True
+EVcar0422,car,Tata Nexon EV,UP14PN0422,56.9,3.3,CCS2,True
+EVbike0423,bike,Ampere Nexus,AP08NT0423,2.5,3.1,Type2,True
+EVcar0424,car,MG ZS EV,KL91ZM0424,50.8,11.0,CCS2,True
+EVbike0425,bike,TVS iQube,GJ27UW0425,4.4,6.5,Bharat-AC001,True
+EVcar0426,car,BYD Atto 3,TN44WS0426,91.2,1.0,Type2,True
+EVcar0427,car,MG ZS EV,GJ04MG0427,91.2,1.0,CCS2,True
+EVcar0428,car,Tata Tiago EV,RJ71RN0428,54.6,2.3,CCS2,True
+EVcar0429,car,MG ZS EV,DL46EP0429,82.7,2.3,Type2,True
+EVcar0430,car,Hyundai Kona Electric,RJ77HG0430,31.6,3.3,CCS2,True
+EVrikshaw0431,rikshaw,Mahindra Treo,MH90PF0431,6.7,5.1,Type2,True
+EVbike0432,bike,Simple One,AP23PJ0432,10.1,6.4,Type2,True
+EVbike0433,bike,Ampere Nexus,KL79BX0433,8.6,7.2,Type2,True
+EVcar0434,car,Tesla Model Y,KA80ZE0434,83.3,22.0,CCS2,True
+EVbike0435,bike,TVS iQube,TS25EG0435,6.8,2.2,Type2,True
+EVcar0436,car,Mahindra XUV400,TS11GV0436,76.2,11.0,CCS2,True
+EVcar0437,car,Tata Punch EV,AP53UN0437,99.2,7.4,Type2,True
+EVcar0438,car,Citroen eC3,UP38BS0438,100.4,7.2,Type2,True
+EVbike0439,bike,Hero Vida V1,KL40HM0439,5.4,1.2,Bharat-AC001,True
+EVcar0440,car,Citroen eC3,KA98BK0440,98.0,3.3,Type2,True
+EVcar0441,car,Tesla Model Y,TN38EF0441,36.4,1.0,CCS2,True
+EVcar0442,car,MG ZS EV,GJ67SW0442,86.2,11.0,CCS2,True
+EVbike0443,bike,Ampere Nexus,TS05SY0443,3.2,7.4,Type2,True
+EVcar0444,car,MG ZS EV,UP29JW0444,66.8,2.3,CCS2,True
+EVrikshaw0445,rikshaw,Atul Elite Cargo,GJ45HA0445,6.3,4.2,Bharat-AC001,True
+EVcar0446,car,MG ZS EV,DL64PB0446,46.1,1.0,Type2,True
+EVcar0447,car,Tata Punch EV,DL35DT0447,42.1,22.0,Type2,True
+EVcar0448,car,Citroen eC3,RJ09JL0448,93.5,7.2,Type2,True
+EVcar0449,car,Hyundai Kona Electric,RJ76YT0449,102.4,22.0,Type2,True
+EVbike0450,bike,TVS iQube,KL68TD0450,6.0,2.0,Type2,True
+EVbike0451,bike,TVS iQube,AP37JW0451,10.8,2.9,Type2,True
+EVcar0452,car,MG ZS EV,AP36AX0452,84.6,7.2,Type2,True
+EVcar0453,car,MG ZS EV,DL55AH0453,31.1,2.3,CCS2,True
+EVcar0454,car,Hyundai Kona Electric,MH76WA0454,36.5,7.4,Type2,True
+EVrikshaw0455,rikshaw,Lohia Narain DX,AP44TE0455,14.6,5.6,Bharat-AC001,True
+EVcar0456,car,Tata Punch EV,DL84YV0456,76.7,7.4,CCS2,True
+EVcar0457,car,Citroen eC3,GJ92KK0457,64.2,11.0,Type2,True
+EVbike0458,bike,Ather 450X,TN52CN0458,9.0,2.7,Bharat-AC001,True
+EVcar0459,car,Hyundai Kona Electric,KA19RH0459,108.6,2.3,Type2,True
+EVcar0460,car,MG ZS EV,MH74PM0460,45.5,7.2,Type2,True
+EVcar0461,car,BYD Atto 3,GJ39LE0461,70.2,11.0,Type2,True
+EVbike0462,bike,Simple One,UP93UH0462,9.7,2.8,Type2,True
+EVrikshaw0463,rikshaw,YC Electric Yatri,TN75GL0463,17.2,9.3,Bharat-AC001,True
+EVcar0464,car,MG ZS EV,TS82HB0464,82.2,7.2,Type2,True
+EVcar0465,car,Tesla Model Y,KL26FW0465,51.7,7.2,Type2,True
+EVrikshaw0466,rikshaw,Piaggio Ape E-City,GJ61PY0466,13.6,5.5,Bharat-AC001,True
+EVbike0467,bike,Ola S1 Pro,AP06AY0467,10.0,4.6,Bharat-AC001,True
+EVcar0468,car,Hyundai Kona Electric,KA46LL0468,75.4,11.0,CCS2,True
+EVrikshaw0469,rikshaw,Lohia Narain DX,KA54VP0469,17.7,8.8,Bharat-AC001,True
+EVbike0470,bike,Ampere Nexus,AP74VM0470,6.7,5.7,Bharat-AC001,True
+EVbike0471,bike,Simple One,DL48CE0471,10.2,4.3,Type2,True
+EVcar0472,car,MG ZS EV,DL65MP0472,54.9,1.0,Type2,True
+EVcar0473,car,Mahindra XUV400,UP77CY0473,85.7,1.0,CCS2,True
+EVbike0474,bike,Hero Vida V1,KL88CU0474,7.2,6.8,Bharat-AC001,True
+EVbike0475,bike,Ampere Nexus,MH94KJ0475,2.7,7.2,Type2,True
+EVcar0476,car,Tesla Model Y,RJ14LG0476,39.8,2.3,CCS2,True
+EVcar0477,car,Tata Tiago EV,TN34WY0477,109.4,22.0,CCS2,True
+EVcar0478,car,Tata Nexon EV,TS66YR0478,46.9,22.0,Type2,True
+EVbike0479,bike,Ampere Nexus,TN39MS0479,8.4,2.7,Bharat-AC001,True
+EVcar0480,car,Tata Nexon EV,TS54UZ0480,75.0,3.3,CCS2,True
+EVcar0481,car,Hyundai Kona Electric,TN49GG0481,91.2,11.0,Type2,True
+EVrikshaw0482,rikshaw,Piaggio Ape E-City,DL24UG0482,13.2,8.5,Bharat-AC001,True
+EVcar0483,car,Tesla Model Y,DL02VX0483,83.3,2.3,Type2,True
+EVcar0484,car,Mahindra XUV400,TN27XY0484,64.4,22.0,Type2,True
+EVrikshaw0485,rikshaw,Mahindra Treo,UP93YV0485,7.0,8.7,Bharat-AC001,True
+EVcar0486,car,MG ZS EV,MH83GV0486,78.7,11.0,Type2,True
+EVbike0487,bike,Bajaj Chetak,AP64GM0487,6.0,5.9,Bharat-AC001,True
+EVrikshaw0488,rikshaw,Atul Elite Cargo,UP87KX0488,4.1,5.3,Bharat-AC001,True
+EVcar0489,car,Tata Nexon EV,GJ88KE0489,56.2,11.0,CCS2,True
+EVcar0490,car,MG ZS EV,TN33FL0490,67.2,2.3,Type2,True
+EVcar0491,car,BYD Atto 3,TS05ZP0491,107.1,1.0,CCS2,True
+EVcar0492,car,Hyundai Kona Electric,AP97BD0492,53.9,7.2,Type2,True
+EVbike0493,bike,TVS iQube,MH02UC0493,3.0,3.8,Bharat-AC001,True
+EVcar0494,car,BYD Atto 3,KA66MV0494,50.8,22.0,CCS2,True
+EVrikshaw0495,rikshaw,Mahindra Treo,RJ92XZ0495,7.8,9.6,Bharat-AC001,True
+EVrikshaw0496,rikshaw,Atul Elite Cargo,DL35EH0496,8.2,5.6,Type2,True
+EVcar0497,car,Tata Tiago EV,TS11FU0497,64.1,1.0,CCS2,True
+EVcar0498,car,Hyundai Kona Electric,UP34BD0498,62.2,11.0,CCS2,True
+EVcar0499,car,Tesla Model Y,RJ02KT0499,66.0,1.0,CCS2,True
+EVcar0500,car,Citroen eC3,TN35SX0500,86.6,1.0,Type2,True

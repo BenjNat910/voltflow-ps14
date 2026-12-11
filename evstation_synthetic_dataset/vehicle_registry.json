@@ -1,0 +1,5005 @@
+{
+  "schema_version": "1.0",
+  "vehicles": [
+    {
+      "vehicle_id": "EVcar0001",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "TN66LD0001",
+      "battery_capacity_kwh": 108.9,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0002",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "KL72RF0002",
+      "battery_capacity_kwh": 83.1,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0003",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "AP67ZH0003",
+      "battery_capacity_kwh": 45.5,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0004",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Euler HiLoad EV",
+      "registration_number": "AP17JV0004",
+      "battery_capacity_kwh": 17.3,
+      "onboard_max_kw": 4.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0005",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "DL28HX0005",
+      "battery_capacity_kwh": 54.0,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0006",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "TS20YE0006",
+      "battery_capacity_kwh": 83.4,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0007",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "TN65LX0007",
+      "battery_capacity_kwh": 66.3,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0008",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "UP06NS0008",
+      "battery_capacity_kwh": 74.2,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0009",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "GJ39MA0009",
+      "battery_capacity_kwh": 14.0,
+      "onboard_max_kw": 8.3,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0010",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "GJ29MA0010",
+      "battery_capacity_kwh": 85.0,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0011",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "UP17JJ0011",
+      "battery_capacity_kwh": 35.8,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0012",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "KA46PT0012",
+      "battery_capacity_kwh": 48.5,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0013",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "UP82FH0013",
+      "battery_capacity_kwh": 3.6,
+      "onboard_max_kw": 3.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0014",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "UP38RE0014",
+      "battery_capacity_kwh": 66.4,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0015",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Euler HiLoad EV",
+      "registration_number": "KA23FC0015",
+      "battery_capacity_kwh": 6.6,
+      "onboard_max_kw": 4.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0016",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "AP56CU0016",
+      "battery_capacity_kwh": 48.4,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0017",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "RJ25BT0017",
+      "battery_capacity_kwh": 82.2,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0018",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "TS58PT0018",
+      "battery_capacity_kwh": 91.0,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0019",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "KL74AR0019",
+      "battery_capacity_kwh": 16.9,
+      "onboard_max_kw": 3.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0020",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "MH69ZN0020",
+      "battery_capacity_kwh": 4.7,
+      "onboard_max_kw": 1.1,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0021",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "AP53JT0021",
+      "battery_capacity_kwh": 13.2,
+      "onboard_max_kw": 5.0,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0022",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "GJ11HX0022",
+      "battery_capacity_kwh": 73.4,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0023",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Euler HiLoad EV",
+      "registration_number": "KA66WM0023",
+      "battery_capacity_kwh": 7.8,
+      "onboard_max_kw": 9.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0024",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "TS84DL0024",
+      "battery_capacity_kwh": 33.7,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0025",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "DL65FZ0025",
+      "battery_capacity_kwh": 93.2,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0026",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "MH44BM0026",
+      "battery_capacity_kwh": 86.9,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0027",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "DL90WL0027",
+      "battery_capacity_kwh": 53.6,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0028",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "DL56TE0028",
+      "battery_capacity_kwh": 76.5,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0029",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "TN77SL0029",
+      "battery_capacity_kwh": 107.4,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0030",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "MH43EG0030",
+      "battery_capacity_kwh": 5.6,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0031",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "AP17JS0031",
+      "battery_capacity_kwh": 73.7,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0032",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "DL25ZG0032",
+      "battery_capacity_kwh": 86.2,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0033",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Kinetic Safar Smart",
+      "registration_number": "RJ77WL0033",
+      "battery_capacity_kwh": 6.6,
+      "onboard_max_kw": 10.9,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0034",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "UP94TV0034",
+      "battery_capacity_kwh": 7.2,
+      "onboard_max_kw": 4.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0035",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "MH03FL0035",
+      "battery_capacity_kwh": 55.6,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0036",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Lohia Narain DX",
+      "registration_number": "DL03NS0036",
+      "battery_capacity_kwh": 13.7,
+      "onboard_max_kw": 5.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0037",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "GJ38GW0037",
+      "battery_capacity_kwh": 99.5,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0038",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "TS57RJ0038",
+      "battery_capacity_kwh": 3.0,
+      "onboard_max_kw": 1.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0039",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "MH19SD0039",
+      "battery_capacity_kwh": 37.1,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0040",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "TS82AK0040",
+      "battery_capacity_kwh": 36.4,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0041",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "DL23TZ0041",
+      "battery_capacity_kwh": 69.5,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0042",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "GJ28CV0042",
+      "battery_capacity_kwh": 106.8,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0043",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "TN84ZA0043",
+      "battery_capacity_kwh": 60.7,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0044",
+      "vehicle_type": "bike",
+      "vehicle_name": "Hero Vida V1",
+      "registration_number": "TS34JD0044",
+      "battery_capacity_kwh": 11.3,
+      "onboard_max_kw": 6.4,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0045",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "KL35JZ0045",
+      "battery_capacity_kwh": 5.3,
+      "onboard_max_kw": 5.8,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0046",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "KA33MV0046",
+      "battery_capacity_kwh": 86.7,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0047",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "GJ89CZ0047",
+      "battery_capacity_kwh": 49.5,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0048",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "KL13HG0048",
+      "battery_capacity_kwh": 89.6,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0049",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "KL69ME0049",
+      "battery_capacity_kwh": 91.3,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0050",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Kinetic Safar Smart",
+      "registration_number": "UP81TC0050",
+      "battery_capacity_kwh": 12.7,
+      "onboard_max_kw": 3.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0051",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "MH04BP0051",
+      "battery_capacity_kwh": 9.6,
+      "onboard_max_kw": 4.7,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0052",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "DL17YD0052",
+      "battery_capacity_kwh": 11.9,
+      "onboard_max_kw": 6.8,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0053",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "KA71DR0053",
+      "battery_capacity_kwh": 93.2,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0054",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "RJ64ZM0054",
+      "battery_capacity_kwh": 33.5,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0055",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "MH01JK0055",
+      "battery_capacity_kwh": 14.6,
+      "onboard_max_kw": 4.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0056",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Euler HiLoad EV",
+      "registration_number": "DL49RH0056",
+      "battery_capacity_kwh": 13.8,
+      "onboard_max_kw": 10.7,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0057",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "DL20XR0057",
+      "battery_capacity_kwh": 4.1,
+      "onboard_max_kw": 1.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0058",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "AP95GC0058",
+      "battery_capacity_kwh": 11.6,
+      "onboard_max_kw": 3.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0059",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "DL86DB0059",
+      "battery_capacity_kwh": 92.1,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0060",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "AP09VW0060",
+      "battery_capacity_kwh": 6.8,
+      "onboard_max_kw": 3.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0061",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "MH35YZ0061",
+      "battery_capacity_kwh": 74.3,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0062",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "TN13ZR0062",
+      "battery_capacity_kwh": 95.7,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0063",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "KL96MU0063",
+      "battery_capacity_kwh": 4.0,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0064",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "UP18FZ0064",
+      "battery_capacity_kwh": 32.8,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0065",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "KA84WT0065",
+      "battery_capacity_kwh": 92.3,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0066",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "RJ81DD0066",
+      "battery_capacity_kwh": 8.1,
+      "onboard_max_kw": 9.6,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0067",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "DL13NN0067",
+      "battery_capacity_kwh": 101.8,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0068",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "KA44TU0068",
+      "battery_capacity_kwh": 41.1,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0069",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "KL54PP0069",
+      "battery_capacity_kwh": 94.4,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0070",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "DL74HR0070",
+      "battery_capacity_kwh": 74.2,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0071",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "RJ06NF0071",
+      "battery_capacity_kwh": 10.1,
+      "onboard_max_kw": 7.4,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0072",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "AP44WV0072",
+      "battery_capacity_kwh": 10.2,
+      "onboard_max_kw": 8.9,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0073",
+      "vehicle_type": "bike",
+      "vehicle_name": "TVS iQube",
+      "registration_number": "UP73PE0073",
+      "battery_capacity_kwh": 2.5,
+      "onboard_max_kw": 5.7,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0074",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "KL55NP0074",
+      "battery_capacity_kwh": 7.2,
+      "onboard_max_kw": 7.7,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0075",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "RJ45GT0075",
+      "battery_capacity_kwh": 34.9,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0076",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "RJ77BL0076",
+      "battery_capacity_kwh": 32.1,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0077",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "RJ16US0077",
+      "battery_capacity_kwh": 3.6,
+      "onboard_max_kw": 4.1,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0078",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "DL53MA0078",
+      "battery_capacity_kwh": 5.1,
+      "onboard_max_kw": 6.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0079",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "RJ71RS0079",
+      "battery_capacity_kwh": 32.6,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0080",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "KL15EV0080",
+      "battery_capacity_kwh": 35.4,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0081",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "RJ13SM0081",
+      "battery_capacity_kwh": 62.5,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0082",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "GJ03JF0082",
+      "battery_capacity_kwh": 67.9,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0083",
+      "vehicle_type": "bike",
+      "vehicle_name": "Simple One",
+      "registration_number": "DL26DS0083",
+      "battery_capacity_kwh": 5.2,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0084",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "GJ31WA0084",
+      "battery_capacity_kwh": 87.6,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0085",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "TN74DL0085",
+      "battery_capacity_kwh": 91.1,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0086",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "DL46BH0086",
+      "battery_capacity_kwh": 6.2,
+      "onboard_max_kw": 2.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0087",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "GJ80LX0087",
+      "battery_capacity_kwh": 4.1,
+      "onboard_max_kw": 6.9,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0088",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "GJ08CW0088",
+      "battery_capacity_kwh": 8.5,
+      "onboard_max_kw": 6.7,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0089",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "KA15KW0089",
+      "battery_capacity_kwh": 16.0,
+      "onboard_max_kw": 7.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0090",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "KA04YE0090",
+      "battery_capacity_kwh": 9.2,
+      "onboard_max_kw": 1.3,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0091",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "TS69YS0091",
+      "battery_capacity_kwh": 3.4,
+      "onboard_max_kw": 4.2,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0092",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "KA16AW0092",
+      "battery_capacity_kwh": 9.3,
+      "onboard_max_kw": 1.1,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0093",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "MH70ZH0093",
+      "battery_capacity_kwh": 5.8,
+      "onboard_max_kw": 7.3,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0094",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "UP21UH0094",
+      "battery_capacity_kwh": 6.9,
+      "onboard_max_kw": 3.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0095",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "DL60AT0095",
+      "battery_capacity_kwh": 11.4,
+      "onboard_max_kw": 2.5,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0096",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "AP56UT0096",
+      "battery_capacity_kwh": 103.5,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0097",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "KL81FB0097",
+      "battery_capacity_kwh": 91.3,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0098",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "RJ71MN0098",
+      "battery_capacity_kwh": 77.4,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0099",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "AP71JD0099",
+      "battery_capacity_kwh": 11.4,
+      "onboard_max_kw": 7.3,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0100",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "KA13ZR0100",
+      "battery_capacity_kwh": 57.3,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0101",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "DL85MV0101",
+      "battery_capacity_kwh": 99.5,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0102",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "KL09MG0102",
+      "battery_capacity_kwh": 57.1,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0103",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Kinetic Safar Smart",
+      "registration_number": "RJ22TP0103",
+      "battery_capacity_kwh": 11.6,
+      "onboard_max_kw": 6.0,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0104",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "DL50MX0104",
+      "battery_capacity_kwh": 70.9,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0105",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "AP99PB0105",
+      "battery_capacity_kwh": 11.4,
+      "onboard_max_kw": 3.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0106",
+      "vehicle_type": "bike",
+      "vehicle_name": "Simple One",
+      "registration_number": "KL14LF0106",
+      "battery_capacity_kwh": 3.3,
+      "onboard_max_kw": 4.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0107",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "DL83MT0107",
+      "battery_capacity_kwh": 8.7,
+      "onboard_max_kw": 8.4,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0108",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "MH88XS0108",
+      "battery_capacity_kwh": 86.7,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0109",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "UP39ZJ0109",
+      "battery_capacity_kwh": 8.2,
+      "onboard_max_kw": 4.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0110",
+      "vehicle_type": "bike",
+      "vehicle_name": "Hero Vida V1",
+      "registration_number": "UP73FJ0110",
+      "battery_capacity_kwh": 6.1,
+      "onboard_max_kw": 5.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0111",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "AP87AW0111",
+      "battery_capacity_kwh": 93.2,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0112",
+      "vehicle_type": "bike",
+      "vehicle_name": "Simple One",
+      "registration_number": "GJ08VS0112",
+      "battery_capacity_kwh": 9.0,
+      "onboard_max_kw": 3.6,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0113",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Kinetic Safar Smart",
+      "registration_number": "AP44DL0113",
+      "battery_capacity_kwh": 17.2,
+      "onboard_max_kw": 8.5,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0114",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "UP69YX0114",
+      "battery_capacity_kwh": 33.1,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0115",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "TS36CG0115",
+      "battery_capacity_kwh": 41.1,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0116",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "UP05DH0116",
+      "battery_capacity_kwh": 75.5,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0117",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "KL97LE0117",
+      "battery_capacity_kwh": 75.2,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0118",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "DL50BE0118",
+      "battery_capacity_kwh": 11.8,
+      "onboard_max_kw": 5.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0119",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "KL04KX0119",
+      "battery_capacity_kwh": 49.9,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0120",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "KL67UH0120",
+      "battery_capacity_kwh": 59.6,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0121",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "MH38CE0121",
+      "battery_capacity_kwh": 76.9,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0122",
+      "vehicle_type": "bike",
+      "vehicle_name": "Simple One",
+      "registration_number": "AP79LU0122",
+      "battery_capacity_kwh": 2.5,
+      "onboard_max_kw": 6.9,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0123",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "DL60VT0123",
+      "battery_capacity_kwh": 86.5,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0124",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "KA01MG0124",
+      "battery_capacity_kwh": 70.1,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0125",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "TN36UB0125",
+      "battery_capacity_kwh": 15.5,
+      "onboard_max_kw": 4.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0126",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "AP11WW0126",
+      "battery_capacity_kwh": 45.3,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0127",
+      "vehicle_type": "bike",
+      "vehicle_name": "TVS iQube",
+      "registration_number": "UP30NC0127",
+      "battery_capacity_kwh": 7.1,
+      "onboard_max_kw": 6.2,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0128",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "KA67DN0128",
+      "battery_capacity_kwh": 82.0,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0129",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "KA32NY0129",
+      "battery_capacity_kwh": 8.4,
+      "onboard_max_kw": 4.3,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0130",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "KA85AB0130",
+      "battery_capacity_kwh": 97.9,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0131",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "AP01ET0131",
+      "battery_capacity_kwh": 75.6,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0132",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "DL03MH0132",
+      "battery_capacity_kwh": 8.0,
+      "onboard_max_kw": 2.9,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0133",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "AP28UH0133",
+      "battery_capacity_kwh": 78.6,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0134",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "TS90CJ0134",
+      "battery_capacity_kwh": 47.0,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0135",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "KL34LT0135",
+      "battery_capacity_kwh": 15.5,
+      "onboard_max_kw": 9.7,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0136",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "AP71KX0136",
+      "battery_capacity_kwh": 81.2,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0137",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "RJ82SX0137",
+      "battery_capacity_kwh": 2.5,
+      "onboard_max_kw": 5.5,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0138",
+      "vehicle_type": "bike",
+      "vehicle_name": "Hero Vida V1",
+      "registration_number": "DL48YT0138",
+      "battery_capacity_kwh": 7.8,
+      "onboard_max_kw": 1.6,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0139",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "DL28WH0139",
+      "battery_capacity_kwh": 8.0,
+      "onboard_max_kw": 3.1,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0140",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "GJ86AY0140",
+      "battery_capacity_kwh": 88.7,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0141",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "RJ82VM0141",
+      "battery_capacity_kwh": 8.9,
+      "onboard_max_kw": 2.8,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0142",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "RJ58ZY0142",
+      "battery_capacity_kwh": 43.3,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0143",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Kinetic Safar Smart",
+      "registration_number": "KL01EM0143",
+      "battery_capacity_kwh": 17.4,
+      "onboard_max_kw": 7.9,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0144",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "AP79LF0144",
+      "battery_capacity_kwh": 3.6,
+      "onboard_max_kw": 3.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0145",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "UP91VZ0145",
+      "battery_capacity_kwh": 6.2,
+      "onboard_max_kw": 3.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0146",
+      "vehicle_type": "bike",
+      "vehicle_name": "TVS iQube",
+      "registration_number": "TN47DU0146",
+      "battery_capacity_kwh": 10.5,
+      "onboard_max_kw": 6.8,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0147",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Lohia Narain DX",
+      "registration_number": "MH45GD0147",
+      "battery_capacity_kwh": 5.1,
+      "onboard_max_kw": 4.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0148",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "GJ18PG0148",
+      "battery_capacity_kwh": 49.3,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0149",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "RJ27GN0149",
+      "battery_capacity_kwh": 43.2,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0150",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "KL27FH0150",
+      "battery_capacity_kwh": 15.2,
+      "onboard_max_kw": 2.9,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0151",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "KA57JD0151",
+      "battery_capacity_kwh": 69.6,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0152",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "DL39RP0152",
+      "battery_capacity_kwh": 5.4,
+      "onboard_max_kw": 1.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0153",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "TN93BJ0153",
+      "battery_capacity_kwh": 14.9,
+      "onboard_max_kw": 2.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0154",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "KA55RB0154",
+      "battery_capacity_kwh": 67.5,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0155",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "MH19EZ0155",
+      "battery_capacity_kwh": 34.2,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0156",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "RJ73SR0156",
+      "battery_capacity_kwh": 3.8,
+      "onboard_max_kw": 6.5,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0157",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "UP31PL0157",
+      "battery_capacity_kwh": 86.9,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0158",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "UP70VU0158",
+      "battery_capacity_kwh": 9.7,
+      "onboard_max_kw": 2.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0159",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "RJ84HF0159",
+      "battery_capacity_kwh": 62.1,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0160",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "AP92ML0160",
+      "battery_capacity_kwh": 59.2,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0161",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "AP90KR0161",
+      "battery_capacity_kwh": 101.1,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0162",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "KL98MA0162",
+      "battery_capacity_kwh": 77.1,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0163",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "TS46DL0163",
+      "battery_capacity_kwh": 87.0,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0164",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "KL52AP0164",
+      "battery_capacity_kwh": 86.2,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0165",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "RJ83RG0165",
+      "battery_capacity_kwh": 9.9,
+      "onboard_max_kw": 3.1,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0166",
+      "vehicle_type": "bike",
+      "vehicle_name": "TVS iQube",
+      "registration_number": "MH26XT0166",
+      "battery_capacity_kwh": 6.2,
+      "onboard_max_kw": 2.6,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0167",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "KA05DH0167",
+      "battery_capacity_kwh": 32.9,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0168",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "AP14XG0168",
+      "battery_capacity_kwh": 82.1,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0169",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "TS66WM0169",
+      "battery_capacity_kwh": 53.0,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0170",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "UP42UK0170",
+      "battery_capacity_kwh": 8.1,
+      "onboard_max_kw": 2.2,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0171",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "TS37GE0171",
+      "battery_capacity_kwh": 94.5,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0172",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "RJ60YH0172",
+      "battery_capacity_kwh": 69.9,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0173",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "UP23SV0173",
+      "battery_capacity_kwh": 75.1,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0174",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "TS35NK0174",
+      "battery_capacity_kwh": 61.2,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0175",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "RJ35GC0175",
+      "battery_capacity_kwh": 102.7,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0176",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "KA01ZG0176",
+      "battery_capacity_kwh": 2.0,
+      "onboard_max_kw": 6.8,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0177",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "MH69SD0177",
+      "battery_capacity_kwh": 12.1,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0178",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "UP69PL0178",
+      "battery_capacity_kwh": 17.3,
+      "onboard_max_kw": 5.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0179",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "UP81ES0179",
+      "battery_capacity_kwh": 53.3,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0180",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "KL25XA0180",
+      "battery_capacity_kwh": 43.3,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0181",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "GJ12ZP0181",
+      "battery_capacity_kwh": 93.9,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0182",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "TS84BA0182",
+      "battery_capacity_kwh": 4.7,
+      "onboard_max_kw": 8.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0183",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "GJ64CC0183",
+      "battery_capacity_kwh": 102.2,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0184",
+      "vehicle_type": "bike",
+      "vehicle_name": "Simple One",
+      "registration_number": "GJ63VW0184",
+      "battery_capacity_kwh": 6.9,
+      "onboard_max_kw": 4.1,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0185",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "MH86RR0185",
+      "battery_capacity_kwh": 71.8,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0186",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "UP37TE0186",
+      "battery_capacity_kwh": 40.7,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0187",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "MH32EE0187",
+      "battery_capacity_kwh": 101.6,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0188",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "GJ58YD0188",
+      "battery_capacity_kwh": 90.2,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0189",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "TN13LC0189",
+      "battery_capacity_kwh": 10.2,
+      "onboard_max_kw": 6.6,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0190",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Lohia Narain DX",
+      "registration_number": "MH05DS0190",
+      "battery_capacity_kwh": 11.2,
+      "onboard_max_kw": 7.5,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0191",
+      "vehicle_type": "bike",
+      "vehicle_name": "Hero Vida V1",
+      "registration_number": "KL08SY0191",
+      "battery_capacity_kwh": 7.7,
+      "onboard_max_kw": 3.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0192",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "KL18LZ0192",
+      "battery_capacity_kwh": 16.6,
+      "onboard_max_kw": 8.9,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0193",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "KA44SU0193",
+      "battery_capacity_kwh": 84.3,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0194",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "UP58DF0194",
+      "battery_capacity_kwh": 51.5,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0195",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "MH35RA0195",
+      "battery_capacity_kwh": 16.1,
+      "onboard_max_kw": 9.0,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0196",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "DL26LT0196",
+      "battery_capacity_kwh": 65.4,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0197",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "UP98FM0197",
+      "battery_capacity_kwh": 4.2,
+      "onboard_max_kw": 8.5,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0198",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "TN23GM0198",
+      "battery_capacity_kwh": 65.7,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0199",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "TN68PA0199",
+      "battery_capacity_kwh": 9.6,
+      "onboard_max_kw": 3.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0200",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Kinetic Safar Smart",
+      "registration_number": "KA55PW0200",
+      "battery_capacity_kwh": 14.6,
+      "onboard_max_kw": 2.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0201",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "KA87CD0201",
+      "battery_capacity_kwh": 10.3,
+      "onboard_max_kw": 2.9,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0202",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "GJ17JY0202",
+      "battery_capacity_kwh": 74.9,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0203",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "DL34WS0203",
+      "battery_capacity_kwh": 61.5,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0204",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "RJ71FE0204",
+      "battery_capacity_kwh": 36.4,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0205",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "RJ51FU0205",
+      "battery_capacity_kwh": 61.2,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0206",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "RJ78UN0206",
+      "battery_capacity_kwh": 79.3,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0207",
+      "vehicle_type": "bike",
+      "vehicle_name": "Hero Vida V1",
+      "registration_number": "DL83YA0207",
+      "battery_capacity_kwh": 11.0,
+      "onboard_max_kw": 3.7,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0208",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "DL81YN0208",
+      "battery_capacity_kwh": 86.2,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0209",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "MH01NL0209",
+      "battery_capacity_kwh": 101.0,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0210",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "KL56YA0210",
+      "battery_capacity_kwh": 92.6,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0211",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "RJ08FB0211",
+      "battery_capacity_kwh": 7.2,
+      "onboard_max_kw": 4.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0212",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "KA73ED0212",
+      "battery_capacity_kwh": 105.0,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0213",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "DL75HW0213",
+      "battery_capacity_kwh": 102.1,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0214",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "UP91LX0214",
+      "battery_capacity_kwh": 17.8,
+      "onboard_max_kw": 4.7,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0215",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "KA48GV0215",
+      "battery_capacity_kwh": 14.1,
+      "onboard_max_kw": 3.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0216",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "RJ41MN0216",
+      "battery_capacity_kwh": 5.4,
+      "onboard_max_kw": 2.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0217",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "KL32JE0217",
+      "battery_capacity_kwh": 5.5,
+      "onboard_max_kw": 7.1,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0218",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "TN67XB0218",
+      "battery_capacity_kwh": 9.4,
+      "onboard_max_kw": 7.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0219",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "RJ71TB0219",
+      "battery_capacity_kwh": 5.7,
+      "onboard_max_kw": 6.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0220",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "UP84DU0220",
+      "battery_capacity_kwh": 7.7,
+      "onboard_max_kw": 10.4,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0221",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "KA17NZ0221",
+      "battery_capacity_kwh": 3.5,
+      "onboard_max_kw": 3.0,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0222",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "TS53HH0222",
+      "battery_capacity_kwh": 87.3,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0223",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "KA87HY0223",
+      "battery_capacity_kwh": 85.5,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0224",
+      "vehicle_type": "bike",
+      "vehicle_name": "Simple One",
+      "registration_number": "TN84ZM0224",
+      "battery_capacity_kwh": 11.5,
+      "onboard_max_kw": 3.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0225",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "MH29EB0225",
+      "battery_capacity_kwh": 3.7,
+      "onboard_max_kw": 5.7,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0226",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "TN76HY0226",
+      "battery_capacity_kwh": 46.7,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0227",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "KA46CU0227",
+      "battery_capacity_kwh": 30.4,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0228",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "DL94VZ0228",
+      "battery_capacity_kwh": 11.4,
+      "onboard_max_kw": 2.7,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0229",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "TN87SW0229",
+      "battery_capacity_kwh": 71.2,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0230",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "TN16YA0230",
+      "battery_capacity_kwh": 9.1,
+      "onboard_max_kw": 3.2,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0231",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "TS06SU0231",
+      "battery_capacity_kwh": 43.2,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0232",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "RJ09XZ0232",
+      "battery_capacity_kwh": 5.5,
+      "onboard_max_kw": 5.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0233",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "RJ97DW0233",
+      "battery_capacity_kwh": 71.5,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0234",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "MH14TH0234",
+      "battery_capacity_kwh": 9.6,
+      "onboard_max_kw": 10.7,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0235",
+      "vehicle_type": "bike",
+      "vehicle_name": "TVS iQube",
+      "registration_number": "KA29VJ0235",
+      "battery_capacity_kwh": 9.1,
+      "onboard_max_kw": 6.0,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0236",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "AP63JY0236",
+      "battery_capacity_kwh": 17.0,
+      "onboard_max_kw": 2.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0237",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "RJ18PM0237",
+      "battery_capacity_kwh": 30.6,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0238",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "MH92CY0238",
+      "battery_capacity_kwh": 8.4,
+      "onboard_max_kw": 7.2,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0239",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "KL20SW0239",
+      "battery_capacity_kwh": 6.0,
+      "onboard_max_kw": 6.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0240",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "TS54ZC0240",
+      "battery_capacity_kwh": 4.5,
+      "onboard_max_kw": 6.3,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0241",
+      "vehicle_type": "bike",
+      "vehicle_name": "Hero Vida V1",
+      "registration_number": "RJ67MK0241",
+      "battery_capacity_kwh": 7.6,
+      "onboard_max_kw": 6.3,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0242",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "TS14XL0242",
+      "battery_capacity_kwh": 17.0,
+      "onboard_max_kw": 3.8,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0243",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "UP07YN0243",
+      "battery_capacity_kwh": 10.2,
+      "onboard_max_kw": 3.0,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0244",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "TN64AN0244",
+      "battery_capacity_kwh": 6.0,
+      "onboard_max_kw": 10.7,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0245",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "AP73CR0245",
+      "battery_capacity_kwh": 4.5,
+      "onboard_max_kw": 7.1,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0246",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "KA75NL0246",
+      "battery_capacity_kwh": 2.5,
+      "onboard_max_kw": 1.7,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0247",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "TN63LA0247",
+      "battery_capacity_kwh": 3.6,
+      "onboard_max_kw": 4.5,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0248",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "KL60WM0248",
+      "battery_capacity_kwh": 65.9,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0249",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Euler HiLoad EV",
+      "registration_number": "TN59PR0249",
+      "battery_capacity_kwh": 5.0,
+      "onboard_max_kw": 2.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0250",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "UP11AJ0250",
+      "battery_capacity_kwh": 106.0,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0251",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "DL16VS0251",
+      "battery_capacity_kwh": 12.9,
+      "onboard_max_kw": 4.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0252",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "KL43GJ0252",
+      "battery_capacity_kwh": 4.5,
+      "onboard_max_kw": 4.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0253",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "UP98VL0253",
+      "battery_capacity_kwh": 50.7,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0254",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "UP86MJ0254",
+      "battery_capacity_kwh": 7.6,
+      "onboard_max_kw": 7.1,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0255",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "UP81YK0255",
+      "battery_capacity_kwh": 97.5,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0256",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "KL49EU0256",
+      "battery_capacity_kwh": 9.2,
+      "onboard_max_kw": 6.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0257",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "AP06ZF0257",
+      "battery_capacity_kwh": 12.3,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0258",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "DL39AR0258",
+      "battery_capacity_kwh": 51.9,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0259",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "UP64TD0259",
+      "battery_capacity_kwh": 59.9,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0260",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "KL77NA0260",
+      "battery_capacity_kwh": 10.9,
+      "onboard_max_kw": 4.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0261",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "TS25TY0261",
+      "battery_capacity_kwh": 62.0,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0262",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "MH12HG0262",
+      "battery_capacity_kwh": 4.7,
+      "onboard_max_kw": 4.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0263",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "MH83ST0263",
+      "battery_capacity_kwh": 81.6,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0264",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "KL25WK0264",
+      "battery_capacity_kwh": 78.6,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0265",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "KA85VS0265",
+      "battery_capacity_kwh": 17.2,
+      "onboard_max_kw": 2.9,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0266",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "RJ71AS0266",
+      "battery_capacity_kwh": 80.7,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0267",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Lohia Narain DX",
+      "registration_number": "MH03BR0267",
+      "battery_capacity_kwh": 10.7,
+      "onboard_max_kw": 3.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0268",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "AP63WN0268",
+      "battery_capacity_kwh": 8.9,
+      "onboard_max_kw": 4.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0269",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "MH14PB0269",
+      "battery_capacity_kwh": 3.0,
+      "onboard_max_kw": 4.2,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0270",
+      "vehicle_type": "bike",
+      "vehicle_name": "Simple One",
+      "registration_number": "GJ81MF0270",
+      "battery_capacity_kwh": 3.3,
+      "onboard_max_kw": 4.1,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0271",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "AP10LP0271",
+      "battery_capacity_kwh": 17.6,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0272",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "RJ41VV0272",
+      "battery_capacity_kwh": 31.7,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0273",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Lohia Narain DX",
+      "registration_number": "RJ19RU0273",
+      "battery_capacity_kwh": 5.3,
+      "onboard_max_kw": 7.3,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0274",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "RJ81AW0274",
+      "battery_capacity_kwh": 10.6,
+      "onboard_max_kw": 5.8,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0275",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "AP69SB0275",
+      "battery_capacity_kwh": 75.3,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0276",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "AP88EB0276",
+      "battery_capacity_kwh": 9.1,
+      "onboard_max_kw": 4.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0277",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "RJ71SF0277",
+      "battery_capacity_kwh": 16.9,
+      "onboard_max_kw": 3.0,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0278",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "TS01AP0278",
+      "battery_capacity_kwh": 92.2,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0279",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "UP86JX0279",
+      "battery_capacity_kwh": 52.2,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0280",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "KL63NU0280",
+      "battery_capacity_kwh": 56.8,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0281",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Kinetic Safar Smart",
+      "registration_number": "KL62NF0281",
+      "battery_capacity_kwh": 6.0,
+      "onboard_max_kw": 4.9,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0282",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "MH92ML0282",
+      "battery_capacity_kwh": 65.0,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0283",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "RJ61HX0283",
+      "battery_capacity_kwh": 10.6,
+      "onboard_max_kw": 2.7,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0284",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "DL80FF0284",
+      "battery_capacity_kwh": 5.5,
+      "onboard_max_kw": 3.1,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0285",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "RJ58EV0285",
+      "battery_capacity_kwh": 14.3,
+      "onboard_max_kw": 6.9,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0286",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "TS77EP0286",
+      "battery_capacity_kwh": 97.7,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0287",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "TS70PA0287",
+      "battery_capacity_kwh": 84.8,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0288",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "RJ93DJ0288",
+      "battery_capacity_kwh": 8.4,
+      "onboard_max_kw": 4.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0289",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "KL59ZT0289",
+      "battery_capacity_kwh": 10.3,
+      "onboard_max_kw": 1.7,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0290",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "TN97SR0290",
+      "battery_capacity_kwh": 59.2,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0291",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "RJ53MP0291",
+      "battery_capacity_kwh": 72.1,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0292",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "MH35GX0292",
+      "battery_capacity_kwh": 56.8,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0293",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "DL54TD0293",
+      "battery_capacity_kwh": 89.3,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0294",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "DL37GZ0294",
+      "battery_capacity_kwh": 6.0,
+      "onboard_max_kw": 2.6,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0295",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "UP01UV0295",
+      "battery_capacity_kwh": 17.2,
+      "onboard_max_kw": 10.9,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0296",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Euler HiLoad EV",
+      "registration_number": "TN14LA0296",
+      "battery_capacity_kwh": 4.3,
+      "onboard_max_kw": 8.1,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0297",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "RJ70SU0297",
+      "battery_capacity_kwh": 76.2,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0298",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "GJ70YR0298",
+      "battery_capacity_kwh": 109.4,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0299",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "KA34FB0299",
+      "battery_capacity_kwh": 90.2,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0300",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "AP90UD0300",
+      "battery_capacity_kwh": 93.4,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0301",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "DL01VN0301",
+      "battery_capacity_kwh": 10.2,
+      "onboard_max_kw": 5.5,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0302",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "KL19ZH0302",
+      "battery_capacity_kwh": 99.2,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0303",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Euler HiLoad EV",
+      "registration_number": "KA98KJ0303",
+      "battery_capacity_kwh": 13.6,
+      "onboard_max_kw": 8.4,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0304",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "UP97BD0304",
+      "battery_capacity_kwh": 72.8,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0305",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "AP06DB0305",
+      "battery_capacity_kwh": 75.1,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0306",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "AP57BJ0306",
+      "battery_capacity_kwh": 95.1,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0307",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Kinetic Safar Smart",
+      "registration_number": "RJ17PK0307",
+      "battery_capacity_kwh": 11.4,
+      "onboard_max_kw": 6.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0308",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "AP89VV0308",
+      "battery_capacity_kwh": 5.1,
+      "onboard_max_kw": 6.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0309",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "RJ54NC0309",
+      "battery_capacity_kwh": 44.4,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0310",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "UP50YN0310",
+      "battery_capacity_kwh": 45.6,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0311",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "DL92WD0311",
+      "battery_capacity_kwh": 81.2,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0312",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "AP79AK0312",
+      "battery_capacity_kwh": 86.7,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0313",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "MH13LH0313",
+      "battery_capacity_kwh": 10.6,
+      "onboard_max_kw": 9.6,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0314",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "KL13PG0314",
+      "battery_capacity_kwh": 58.8,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0315",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "GJ84UM0315",
+      "battery_capacity_kwh": 6.4,
+      "onboard_max_kw": 2.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0316",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "GJ10LY0316",
+      "battery_capacity_kwh": 70.8,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0317",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "RJ08HV0317",
+      "battery_capacity_kwh": 104.1,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0318",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "GJ39XF0318",
+      "battery_capacity_kwh": 80.2,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0319",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "GJ09TG0319",
+      "battery_capacity_kwh": 34.5,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0320",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "MH40BR0320",
+      "battery_capacity_kwh": 49.7,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0321",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "GJ55XL0321",
+      "battery_capacity_kwh": 96.0,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0322",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "KL08TJ0322",
+      "battery_capacity_kwh": 85.4,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0323",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "DL25ND0323",
+      "battery_capacity_kwh": 30.4,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0324",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Lohia Narain DX",
+      "registration_number": "KL17CU0324",
+      "battery_capacity_kwh": 15.3,
+      "onboard_max_kw": 4.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0325",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "KA07EJ0325",
+      "battery_capacity_kwh": 65.5,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0326",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "TN72JX0326",
+      "battery_capacity_kwh": 57.8,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0327",
+      "vehicle_type": "bike",
+      "vehicle_name": "Simple One",
+      "registration_number": "MH87KY0327",
+      "battery_capacity_kwh": 4.6,
+      "onboard_max_kw": 1.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0328",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "TN39MG0328",
+      "battery_capacity_kwh": 99.5,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0329",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "RJ28BS0329",
+      "battery_capacity_kwh": 7.9,
+      "onboard_max_kw": 5.9,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0330",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "RJ44EP0330",
+      "battery_capacity_kwh": 3.9,
+      "onboard_max_kw": 5.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0331",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "RJ72GM0331",
+      "battery_capacity_kwh": 34.8,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0332",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "TS83BD0332",
+      "battery_capacity_kwh": 43.0,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0333",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "UP78SC0333",
+      "battery_capacity_kwh": 71.0,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0334",
+      "vehicle_type": "bike",
+      "vehicle_name": "Hero Vida V1",
+      "registration_number": "UP86YR0334",
+      "battery_capacity_kwh": 7.9,
+      "onboard_max_kw": 1.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0335",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "AP88KW0335",
+      "battery_capacity_kwh": 4.4,
+      "onboard_max_kw": 4.1,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0336",
+      "vehicle_type": "bike",
+      "vehicle_name": "Hero Vida V1",
+      "registration_number": "UP75HG0336",
+      "battery_capacity_kwh": 7.1,
+      "onboard_max_kw": 5.0,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0337",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "MH67WR0337",
+      "battery_capacity_kwh": 5.3,
+      "onboard_max_kw": 2.7,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0338",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "RJ45BY0338",
+      "battery_capacity_kwh": 96.9,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0339",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "DL53LT0339",
+      "battery_capacity_kwh": 43.8,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0340",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "RJ80EF0340",
+      "battery_capacity_kwh": 108.5,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0341",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "GJ08RK0341",
+      "battery_capacity_kwh": 88.7,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0342",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "GJ08RN0342",
+      "battery_capacity_kwh": 3.3,
+      "onboard_max_kw": 4.7,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0343",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "TS19AU0343",
+      "battery_capacity_kwh": 81.8,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0344",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "KA51SP0344",
+      "battery_capacity_kwh": 11.9,
+      "onboard_max_kw": 6.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0345",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "KL23RV0345",
+      "battery_capacity_kwh": 107.7,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0346",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Kinetic Safar Smart",
+      "registration_number": "TN61CS0346",
+      "battery_capacity_kwh": 16.9,
+      "onboard_max_kw": 7.9,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0347",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "GJ77AV0347",
+      "battery_capacity_kwh": 41.8,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0348",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "MH51EJ0348",
+      "battery_capacity_kwh": 17.5,
+      "onboard_max_kw": 8.3,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0349",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "RJ45UG0349",
+      "battery_capacity_kwh": 43.6,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0350",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "DL61KA0350",
+      "battery_capacity_kwh": 7.8,
+      "onboard_max_kw": 4.9,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0351",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "MH24BK0351",
+      "battery_capacity_kwh": 105.3,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0352",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "UP11GF0352",
+      "battery_capacity_kwh": 60.4,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0353",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "MH51YP0353",
+      "battery_capacity_kwh": 12.4,
+      "onboard_max_kw": 7.0,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0354",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "MH42CP0354",
+      "battery_capacity_kwh": 11.1,
+      "onboard_max_kw": 6.9,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0355",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "MH29BH0355",
+      "battery_capacity_kwh": 52.7,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0356",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "MH22EW0356",
+      "battery_capacity_kwh": 69.1,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0357",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "UP50AK0357",
+      "battery_capacity_kwh": 105.9,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0358",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "KA89DC0358",
+      "battery_capacity_kwh": 72.1,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0359",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "GJ68JW0359",
+      "battery_capacity_kwh": 8.9,
+      "onboard_max_kw": 2.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0360",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "RJ92SD0360",
+      "battery_capacity_kwh": 3.9,
+      "onboard_max_kw": 2.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0361",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "DL63UF0361",
+      "battery_capacity_kwh": 49.9,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0362",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "AP37MT0362",
+      "battery_capacity_kwh": 3.3,
+      "onboard_max_kw": 2.4,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0363",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "DL42ZM0363",
+      "battery_capacity_kwh": 74.6,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0364",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "KA29UY0364",
+      "battery_capacity_kwh": 5.6,
+      "onboard_max_kw": 7.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0365",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "UP21BR0365",
+      "battery_capacity_kwh": 49.8,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0366",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "UP31CN0366",
+      "battery_capacity_kwh": 10.2,
+      "onboard_max_kw": 3.8,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0367",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "DL89UD0367",
+      "battery_capacity_kwh": 35.4,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0368",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "TS63ZT0368",
+      "battery_capacity_kwh": 7.8,
+      "onboard_max_kw": 3.0,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0369",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "GJ79LL0369",
+      "battery_capacity_kwh": 8.1,
+      "onboard_max_kw": 10.6,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0370",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "UP63SW0370",
+      "battery_capacity_kwh": 14.5,
+      "onboard_max_kw": 9.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0371",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Kinetic Safar Smart",
+      "registration_number": "UP85DZ0371",
+      "battery_capacity_kwh": 8.4,
+      "onboard_max_kw": 5.8,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0372",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "AP02TA0372",
+      "battery_capacity_kwh": 8.2,
+      "onboard_max_kw": 7.7,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0373",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "KA23RS0373",
+      "battery_capacity_kwh": 41.0,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0374",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "UP94WH0374",
+      "battery_capacity_kwh": 9.8,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0375",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "GJ72HB0375",
+      "battery_capacity_kwh": 94.5,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0376",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "KL29BF0376",
+      "battery_capacity_kwh": 81.6,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0377",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "DL49MC0377",
+      "battery_capacity_kwh": 78.4,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0378",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Euler HiLoad EV",
+      "registration_number": "AP94KM0378",
+      "battery_capacity_kwh": 17.9,
+      "onboard_max_kw": 8.7,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0379",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "RJ45GA0379",
+      "battery_capacity_kwh": 2.1,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0380",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "RJ75CB0380",
+      "battery_capacity_kwh": 108.9,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0381",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "UP07MH0381",
+      "battery_capacity_kwh": 49.2,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0382",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "RJ55BR0382",
+      "battery_capacity_kwh": 56.1,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0383",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "RJ95RP0383",
+      "battery_capacity_kwh": 71.6,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0384",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "TS75DJ0384",
+      "battery_capacity_kwh": 60.8,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0385",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "MH20YG0385",
+      "battery_capacity_kwh": 11.4,
+      "onboard_max_kw": 3.0,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0386",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "RJ50SS0386",
+      "battery_capacity_kwh": 103.6,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0387",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "MH21TM0387",
+      "battery_capacity_kwh": 12.7,
+      "onboard_max_kw": 8.4,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0388",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "GJ89FF0388",
+      "battery_capacity_kwh": 81.5,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0389",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "MH73DL0389",
+      "battery_capacity_kwh": 88.3,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0390",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "GJ87KN0390",
+      "battery_capacity_kwh": 50.7,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0391",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Euler HiLoad EV",
+      "registration_number": "TS52HK0391",
+      "battery_capacity_kwh": 13.1,
+      "onboard_max_kw": 8.8,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0392",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "RJ75FY0392",
+      "battery_capacity_kwh": 14.9,
+      "onboard_max_kw": 9.3,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0393",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Euler HiLoad EV",
+      "registration_number": "AP30VT0393",
+      "battery_capacity_kwh": 9.1,
+      "onboard_max_kw": 10.4,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0394",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "RJ39XT0394",
+      "battery_capacity_kwh": 30.6,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0395",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "AP57YW0395",
+      "battery_capacity_kwh": 38.7,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0396",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "KL54AE0396",
+      "battery_capacity_kwh": 7.2,
+      "onboard_max_kw": 10.7,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0397",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "RJ99JH0397",
+      "battery_capacity_kwh": 34.9,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0398",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "TS70XT0398",
+      "battery_capacity_kwh": 17.1,
+      "onboard_max_kw": 4.1,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0399",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "UP25KC0399",
+      "battery_capacity_kwh": 59.3,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0400",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "RJ03CD0400",
+      "battery_capacity_kwh": 35.9,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0401",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "GJ42NU0401",
+      "battery_capacity_kwh": 8.3,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0402",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "TS80EM0402",
+      "battery_capacity_kwh": 74.1,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0403",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "AP68VA0403",
+      "battery_capacity_kwh": 90.4,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0404",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "TS85ZC0404",
+      "battery_capacity_kwh": 10.8,
+      "onboard_max_kw": 10.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0405",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "TS71VC0405",
+      "battery_capacity_kwh": 80.9,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0406",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Bajaj RE E-Tec",
+      "registration_number": "GJ26GV0406",
+      "battery_capacity_kwh": 7.7,
+      "onboard_max_kw": 9.9,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0407",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "GJ64DR0407",
+      "battery_capacity_kwh": 109.5,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0408",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Lohia Narain DX",
+      "registration_number": "AP22KW0408",
+      "battery_capacity_kwh": 10.7,
+      "onboard_max_kw": 10.7,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0409",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "TS69YR0409",
+      "battery_capacity_kwh": 84.8,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0410",
+      "vehicle_type": "bike",
+      "vehicle_name": "TVS iQube",
+      "registration_number": "TN67CE0410",
+      "battery_capacity_kwh": 10.3,
+      "onboard_max_kw": 6.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0411",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "KL55DV0411",
+      "battery_capacity_kwh": 5.8,
+      "onboard_max_kw": 2.5,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0412",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "RJ60ZD0412",
+      "battery_capacity_kwh": 12.4,
+      "onboard_max_kw": 7.9,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0413",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "DL99JX0413",
+      "battery_capacity_kwh": 37.4,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0414",
+      "vehicle_type": "bike",
+      "vehicle_name": "Hero Vida V1",
+      "registration_number": "TS31XZ0414",
+      "battery_capacity_kwh": 8.6,
+      "onboard_max_kw": 4.6,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0415",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "TS27WF0415",
+      "battery_capacity_kwh": 107.2,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0416",
+      "vehicle_type": "bike",
+      "vehicle_name": "River Indie",
+      "registration_number": "TS84HG0416",
+      "battery_capacity_kwh": 7.4,
+      "onboard_max_kw": 5.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0417",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "TN22BW0417",
+      "battery_capacity_kwh": 79.7,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0418",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "AP37KS0418",
+      "battery_capacity_kwh": 80.9,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0419",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "GJ39MU0419",
+      "battery_capacity_kwh": 62.2,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0420",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Lohia Narain DX",
+      "registration_number": "RJ16JX0420",
+      "battery_capacity_kwh": 9.7,
+      "onboard_max_kw": 2.3,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0421",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "AP98PX0421",
+      "battery_capacity_kwh": 97.5,
+      "onboard_max_kw": 7.2,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0422",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "UP14PN0422",
+      "battery_capacity_kwh": 56.9,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0423",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "AP08NT0423",
+      "battery_capacity_kwh": 2.5,
+      "onboard_max_kw": 3.1,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0424",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "KL91ZM0424",
+      "battery_capacity_kwh": 50.8,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0425",
+      "vehicle_type": "bike",
+      "vehicle_name": "TVS iQube",
+      "registration_number": "GJ27UW0425",
+      "battery_capacity_kwh": 4.4,
+      "onboard_max_kw": 6.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0426",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "TN44WS0426",
+      "battery_capacity_kwh": 91.2,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0427",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "GJ04MG0427",
+      "battery_capacity_kwh": 91.2,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0428",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "RJ71RN0428",
+      "battery_capacity_kwh": 54.6,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0429",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "DL46EP0429",
+      "battery_capacity_kwh": 82.7,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0430",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "RJ77HG0430",
+      "battery_capacity_kwh": 31.6,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0431",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "MH90PF0431",
+      "battery_capacity_kwh": 6.7,
+      "onboard_max_kw": 5.1,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0432",
+      "vehicle_type": "bike",
+      "vehicle_name": "Simple One",
+      "registration_number": "AP23PJ0432",
+      "battery_capacity_kwh": 10.1,
+      "onboard_max_kw": 6.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0433",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "KL79BX0433",
+      "battery_capacity_kwh": 8.6,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0434",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "KA80ZE0434",
+      "battery_capacity_kwh": 83.3,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0435",
+      "vehicle_type": "bike",
+      "vehicle_name": "TVS iQube",
+      "registration_number": "TS25EG0435",
+      "battery_capacity_kwh": 6.8,
+      "onboard_max_kw": 2.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0436",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "TS11GV0436",
+      "battery_capacity_kwh": 76.2,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0437",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "AP53UN0437",
+      "battery_capacity_kwh": 99.2,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0438",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "UP38BS0438",
+      "battery_capacity_kwh": 100.4,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0439",
+      "vehicle_type": "bike",
+      "vehicle_name": "Hero Vida V1",
+      "registration_number": "KL40HM0439",
+      "battery_capacity_kwh": 5.4,
+      "onboard_max_kw": 1.2,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0440",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "KA98BK0440",
+      "battery_capacity_kwh": 98.0,
+      "onboard_max_kw": 3.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0441",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "TN38EF0441",
+      "battery_capacity_kwh": 36.4,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0442",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "GJ67SW0442",
+      "battery_capacity_kwh": 86.2,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0443",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "TS05SY0443",
+      "battery_capacity_kwh": 3.2,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0444",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "UP29JW0444",
+      "battery_capacity_kwh": 66.8,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0445",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "GJ45HA0445",
+      "battery_capacity_kwh": 6.3,
+      "onboard_max_kw": 4.2,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0446",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "DL64PB0446",
+      "battery_capacity_kwh": 46.1,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0447",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "DL35DT0447",
+      "battery_capacity_kwh": 42.1,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0448",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "RJ09JL0448",
+      "battery_capacity_kwh": 93.5,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0449",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "RJ76YT0449",
+      "battery_capacity_kwh": 102.4,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0450",
+      "vehicle_type": "bike",
+      "vehicle_name": "TVS iQube",
+      "registration_number": "KL68TD0450",
+      "battery_capacity_kwh": 6.0,
+      "onboard_max_kw": 2.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0451",
+      "vehicle_type": "bike",
+      "vehicle_name": "TVS iQube",
+      "registration_number": "AP37JW0451",
+      "battery_capacity_kwh": 10.8,
+      "onboard_max_kw": 2.9,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0452",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "AP36AX0452",
+      "battery_capacity_kwh": 84.6,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0453",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "DL55AH0453",
+      "battery_capacity_kwh": 31.1,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0454",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "MH76WA0454",
+      "battery_capacity_kwh": 36.5,
+      "onboard_max_kw": 7.4,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0455",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Lohia Narain DX",
+      "registration_number": "AP44TE0455",
+      "battery_capacity_kwh": 14.6,
+      "onboard_max_kw": 5.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0456",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Punch EV",
+      "registration_number": "DL84YV0456",
+      "battery_capacity_kwh": 76.7,
+      "onboard_max_kw": 7.4,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0457",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "GJ92KK0457",
+      "battery_capacity_kwh": 64.2,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0458",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ather 450X",
+      "registration_number": "TN52CN0458",
+      "battery_capacity_kwh": 9.0,
+      "onboard_max_kw": 2.7,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0459",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "KA19RH0459",
+      "battery_capacity_kwh": 108.6,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0460",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "MH74PM0460",
+      "battery_capacity_kwh": 45.5,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0461",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "GJ39LE0461",
+      "battery_capacity_kwh": 70.2,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0462",
+      "vehicle_type": "bike",
+      "vehicle_name": "Simple One",
+      "registration_number": "UP93UH0462",
+      "battery_capacity_kwh": 9.7,
+      "onboard_max_kw": 2.8,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0463",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "YC Electric Yatri",
+      "registration_number": "TN75GL0463",
+      "battery_capacity_kwh": 17.2,
+      "onboard_max_kw": 9.3,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0464",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "TS82HB0464",
+      "battery_capacity_kwh": 82.2,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0465",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "KL26FW0465",
+      "battery_capacity_kwh": 51.7,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0466",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "GJ61PY0466",
+      "battery_capacity_kwh": 13.6,
+      "onboard_max_kw": 5.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0467",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ola S1 Pro",
+      "registration_number": "AP06AY0467",
+      "battery_capacity_kwh": 10.0,
+      "onboard_max_kw": 4.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0468",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "KA46LL0468",
+      "battery_capacity_kwh": 75.4,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0469",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Lohia Narain DX",
+      "registration_number": "KA54VP0469",
+      "battery_capacity_kwh": 17.7,
+      "onboard_max_kw": 8.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0470",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "AP74VM0470",
+      "battery_capacity_kwh": 6.7,
+      "onboard_max_kw": 5.7,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0471",
+      "vehicle_type": "bike",
+      "vehicle_name": "Simple One",
+      "registration_number": "DL48CE0471",
+      "battery_capacity_kwh": 10.2,
+      "onboard_max_kw": 4.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0472",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "DL65MP0472",
+      "battery_capacity_kwh": 54.9,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0473",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "UP77CY0473",
+      "battery_capacity_kwh": 85.7,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0474",
+      "vehicle_type": "bike",
+      "vehicle_name": "Hero Vida V1",
+      "registration_number": "KL88CU0474",
+      "battery_capacity_kwh": 7.2,
+      "onboard_max_kw": 6.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0475",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "MH94KJ0475",
+      "battery_capacity_kwh": 2.7,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0476",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "RJ14LG0476",
+      "battery_capacity_kwh": 39.8,
+      "onboard_max_kw": 2.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0477",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "TN34WY0477",
+      "battery_capacity_kwh": 109.4,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0478",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "TS66YR0478",
+      "battery_capacity_kwh": 46.9,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0479",
+      "vehicle_type": "bike",
+      "vehicle_name": "Ampere Nexus",
+      "registration_number": "TN39MS0479",
+      "battery_capacity_kwh": 8.4,
+      "onboard_max_kw": 2.7,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0480",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "TS54UZ0480",
+      "battery_capacity_kwh": 75.0,
+      "onboard_max_kw": 3.3,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0481",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "TN49GG0481",
+      "battery_capacity_kwh": 91.2,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0482",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Piaggio Ape E-City",
+      "registration_number": "DL24UG0482",
+      "battery_capacity_kwh": 13.2,
+      "onboard_max_kw": 8.5,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0483",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "DL02VX0483",
+      "battery_capacity_kwh": 83.3,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0484",
+      "vehicle_type": "car",
+      "vehicle_name": "Mahindra XUV400",
+      "registration_number": "TN27XY0484",
+      "battery_capacity_kwh": 64.4,
+      "onboard_max_kw": 22.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0485",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "UP93YV0485",
+      "battery_capacity_kwh": 7.0,
+      "onboard_max_kw": 8.7,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0486",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "MH83GV0486",
+      "battery_capacity_kwh": 78.7,
+      "onboard_max_kw": 11.0,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0487",
+      "vehicle_type": "bike",
+      "vehicle_name": "Bajaj Chetak",
+      "registration_number": "AP64GM0487",
+      "battery_capacity_kwh": 6.0,
+      "onboard_max_kw": 5.9,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0488",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "UP87KX0488",
+      "battery_capacity_kwh": 4.1,
+      "onboard_max_kw": 5.3,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0489",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Nexon EV",
+      "registration_number": "GJ88KE0489",
+      "battery_capacity_kwh": 56.2,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0490",
+      "vehicle_type": "car",
+      "vehicle_name": "MG ZS EV",
+      "registration_number": "TN33FL0490",
+      "battery_capacity_kwh": 67.2,
+      "onboard_max_kw": 2.3,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0491",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "TS05ZP0491",
+      "battery_capacity_kwh": 107.1,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0492",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "AP97BD0492",
+      "battery_capacity_kwh": 53.9,
+      "onboard_max_kw": 7.2,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVbike0493",
+      "vehicle_type": "bike",
+      "vehicle_name": "TVS iQube",
+      "registration_number": "MH02UC0493",
+      "battery_capacity_kwh": 3.0,
+      "onboard_max_kw": 3.8,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0494",
+      "vehicle_type": "car",
+      "vehicle_name": "BYD Atto 3",
+      "registration_number": "KA66MV0494",
+      "battery_capacity_kwh": 50.8,
+      "onboard_max_kw": 22.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0495",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Mahindra Treo",
+      "registration_number": "RJ92XZ0495",
+      "battery_capacity_kwh": 7.8,
+      "onboard_max_kw": 9.6,
+      "connector": "Bharat-AC001",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVrikshaw0496",
+      "vehicle_type": "rikshaw",
+      "vehicle_name": "Atul Elite Cargo",
+      "registration_number": "DL35EH0496",
+      "battery_capacity_kwh": 8.2,
+      "onboard_max_kw": 5.6,
+      "connector": "Type2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0497",
+      "vehicle_type": "car",
+      "vehicle_name": "Tata Tiago EV",
+      "registration_number": "TS11FU0497",
+      "battery_capacity_kwh": 64.1,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0498",
+      "vehicle_type": "car",
+      "vehicle_name": "Hyundai Kona Electric",
+      "registration_number": "UP34BD0498",
+      "battery_capacity_kwh": 62.2,
+      "onboard_max_kw": 11.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0499",
+      "vehicle_type": "car",
+      "vehicle_name": "Tesla Model Y",
+      "registration_number": "RJ02KT0499",
+      "battery_capacity_kwh": 66.0,
+      "onboard_max_kw": 1.0,
+      "connector": "CCS2",
+      "registered": true
+    },
+    {
+      "vehicle_id": "EVcar0500",
+      "vehicle_type": "car",
+      "vehicle_name": "Citroen eC3",
+      "registration_number": "TN35SX0500",
+      "battery_capacity_kwh": 86.6,
+      "onboard_max_kw": 1.0,
+      "connector": "Type2",
+      "registered": true
+    }
+  ]
+}
